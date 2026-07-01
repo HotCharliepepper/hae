@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
-<title>PEONY 12-Month Sales Infrastructure Program v0.4</title>
-<meta content="PEONY의 기업·기관 행사 수주 기반과 웨딩 B2B 가능성을 검증·구축·운영하는 12개월 디지털 영업 시스템 제안" name="description"/>
+<title>PEONY 12-Month B2B Sales Foundation · Final v0.9</title>
+<meta content="PEONY의 기업·기관 행사 경험을 사례·홈페이지·문의 구조·12개월 운영으로 연결하는 B2B 영업 기반 구축 제안" name="description"/>
 <meta content="#0F1923" name="theme-color"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -133,7 +133,6 @@ body{margin:0;background:var(--night);color:var(--ink);font-family:var(--sans);l
 }
 @media print{.actions,.progress{display:none}.hero,.toc,.section,.closing{break-after:page;min-height:100vh;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 
-/* PEONY 12-MONTH REBUILD v0.2 */
 .hero__facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
 .hero__facts span{border:1px solid rgba(201,169,110,.24);border-radius:999px;padding:9px 13px;color:#F0DFC1;font-size:12px}
 .direct{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:stretch}
@@ -167,7 +166,6 @@ body{margin:0;background:var(--night);color:var(--ink);font-family:var(--sans);l
 .time-output strong{font:700 30px/1 var(--display);color:#6E5730}
 @media(max-width:900px){.direct,.team,.timeline12,.report,.include{grid-template-columns:1fr}}
 
-/* v0.2 visualization & payment */
 .visual-stack{display:grid;grid-template-columns:1fr;gap:18px;margin-top:28px}
 .visual-row{display:grid;grid-template-columns:160px 1fr 180px;gap:18px;align-items:center;padding:22px;border:1px solid var(--line);border-radius:12px;background:#fff}
 .visual-row .vnum{font:700 44px/1 var(--display);color:var(--gold)}
@@ -192,8 +190,6 @@ body{margin:0;background:var(--night);color:var(--ink);font-family:var(--sans);l
 .share-note{margin-top:22px;padding:24px 26px;border:1px dashed var(--gold);border-radius:10px;background:#FBF6EC}
 @media(max-width:900px){.visual-row{grid-template-columns:1fr}.payment-grid,.range-grid,.branch-map{grid-template-columns:1fr}.branch-mid{transform:rotate(90deg)}}
 
-
-/* v0.3 EXECUTIVE / ROI REFRAME */
 .hero__sub{max-width:900px}
 .metric-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .metric-card{padding:28px 24px;border-radius:10px;background:#fff;border:1px solid rgba(15,25,35,.08);border-top:4px solid var(--gold)}
@@ -258,7 +254,6 @@ body{margin:0;background:var(--night);color:var(--ink);font-family:var(--sans);l
  .reason-table{display:block;overflow-x:auto}
 }
 
-/* v0.4 PROOF / SCOPE / OUTPUT PREVIEW */
 .status-pill{display:inline-flex;align-items:center;border-radius:999px;padding:6px 9px;font:700 10px/1 var(--sans);letter-spacing:.06em;border:1px solid var(--line);background:#F8F5EF;color:#6D5733}
 .status-pill.confirmed{background:#EAF5F0;border-color:#B9DCCE;color:#24634C}.status-pill.working{background:#FBF4E6;border-color:#E4CFA7;color:#7A5F2E}.status-pill.decision{background:#EDF2F7;border-color:#C7D4E2;color:#35526A}
 .arch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
@@ -295,261 +290,311 @@ body{margin:0;background:var(--night);color:var(--ink);font-family:var(--sans);l
 .dashboard-mini{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.dashboard-mini div{padding:16px;border-radius:8px;background:#F4F1EA;border-top:3px solid var(--gold)}.dashboard-mini b{display:block;color:#80693E;font:700 20px/1 var(--display);margin-bottom:7px}.dashboard-mini span{font-size:10px;color:#666}
 .gate-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:24px}.gate{padding:22px 18px;border-radius:9px;background:#F8F5EF;border:1px solid var(--line)}.gate b{display:block;color:#80693E;font:600 10px/1 var(--display);letter-spacing:.12em;margin-bottom:10px}.gate p{font-size:13px;color:var(--muted);line-height:1.8}
 @media(max-width:900px){.arch-grid,.month-matrix,.output-totals,.program-compare,.method-flow,.evidence-grid,.screen-grid,.gate-grid{grid-template-columns:1fr}.program-arrow{transform:rotate(90deg)}.screen{min-height:auto}}
+
+.section-lead-light{max-width:900px;color:rgba(255,255,255,.68);margin-top:-20px;margin-bottom:34px}
+.quarter-stack{display:grid;gap:14px;margin-top:34px}.quarter-row{display:grid;grid-template-columns:190px 1fr;gap:18px;align-items:stretch}.quarter-head{padding:26px 22px;border-radius:12px;background:rgba(201,169,110,.09);border:1px solid rgba(201,169,110,.22);display:flex;flex-direction:column;justify-content:center}.quarter-head em{font:700 30px/1 var(--display);color:var(--gold);font-style:normal}.quarter-head strong{display:block;margin:12px 0 8px;font-family:var(--serif);font-size:19px}.quarter-head span{color:rgba(255,255,255,.58);font-size:13px;line-height:1.7}.quarter-months{display:grid;grid-template-columns:1fr 34px 1fr 34px 1fr;gap:8px;align-items:stretch}.quarter-months .month-card{min-height:170px}.month-arrow,.quarter-down{display:grid;place-items:center;color:var(--gold);font:700 28px/1 var(--display)}.quarter-down{height:20px;margin-left:190px}.compact-details{margin-top:20px}.compact-details summary{font-size:18px}
+.preview-form{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.field-help{display:block;margin-top:8px;color:var(--muted);font-size:12px}.preview-actions{padding:22px 0 0}.project-photo{height:150px;border-radius:9px;background:linear-gradient(135deg,#E9E2D5,#D6CCBA);display:grid;place-items:center;margin:16px 0;background-size:cover;background-position:center;overflow:hidden}.project-photo span{font-size:12px;color:#7C6B50;background:rgba(255,255,255,.8);padding:6px 10px;border-radius:999px}.mock-stage.has-image:before,.project-photo.has-image span{display:none}
+.core-kpi{grid-template-columns:repeat(4,1fr)}
+.investment-flow{display:grid;grid-template-columns:1fr 34px 1fr 34px 1fr 34px 1fr;gap:8px;align-items:stretch;margin-top:34px}.investment-step{padding:28px 24px;border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:0 8px 28px rgba(15,25,35,.05)}.investment-step b{display:block;color:#80693E;font:600 11px/1 var(--display);letter-spacing:.13em}.investment-step strong{display:block;margin:16px 0 14px;font:700 36px/1 var(--display);color:var(--night)}.investment-step h3{font-size:20px}.investment-step p{font-size:13px;color:var(--muted)}.investment-step span{display:block;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;line-height:1.7;color:#6C5835}.investment-arrow{display:grid;place-items:center;color:var(--gold);font:700 28px/1 var(--display)}.decision-callout{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:24px;padding:22px 24px;background:var(--navy);color:#fff;border-radius:10px}.decision-callout b{color:var(--gold);margin-right:6px}.decision-callout span{font-size:13px;color:rgba(255,255,255,.74)}
+.action-three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:26px}.action-three>div{padding:26px;border-radius:10px;background:#fff;border:1px solid var(--line)}.action-three b{display:block;color:#80693E;font:600 11px/1 var(--display);letter-spacing:.12em}.action-three strong{display:block;margin:12px 0 8px;font-family:var(--serif);font-size:19px}.action-three p{font-size:13px;color:var(--muted)}
+@media(max-width:1000px){.quarter-row{grid-template-columns:1fr}.quarter-head{min-height:auto}.quarter-months{grid-template-columns:1fr}.month-arrow{transform:rotate(90deg);min-height:24px}.quarter-down{margin-left:0}.investment-flow{grid-template-columns:1fr}.investment-arrow{transform:rotate(90deg);min-height:24px}.core-kpi,.preview-form,.action-three{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.core-kpi,.preview-form,.action-three{grid-template-columns:1fr}.quarter-head{padding:22px}.quarter-months .month-card{min-height:auto}.investment-step{padding:24px 20px}}
+@media print{details:not([open])>:not(summary){display:block!important}details summary::after{display:none!important}.preview-editor{display:none!important}}
+
+.bridge-note{margin-top:26px;padding:26px 28px;border:1px solid var(--line);border-radius:10px;background:#F8F5EF}.bridge-note b{display:block;margin-bottom:8px;color:#6D5733;font-family:var(--serif)}.bridge-note p{margin:0;color:var(--muted);font-size:14px;line-height:1.95}
+.field input[type=text],.field input[type=number],.field input[type=file]{width:100%;border:1px solid #D9DDE0;border-radius:9px;background:#fff;padding:13px 14px;font:14px/1.6 var(--sans);color:var(--ink);outline:none}.field input[type=file]{padding:10px}.field input:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,169,110,.13)}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid rgba(201,169,110,.45);outline-offset:3px}
+.decision-callout .decision-explain{flex-basis:100%;margin-top:-4px;color:rgba(255,255,255,.86);line-height:1.8}
+.closing__promise{padding-left:18px;border-left:2px solid rgba(201,169,110,.55)}
+
+.scope-count{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0 30px}.scope-count>div{padding:22px 20px;border-radius:10px;border:1px solid var(--line);background:#fff}.scope-count b{display:block;color:#80693E;font:700 26px/1 var(--display);margin-bottom:9px}.scope-count span{font-size:13px;color:var(--muted);line-height:1.7}.scope-count .exclude{background:#F7F3EC;border-style:dashed}.scope-count .exclude b{color:#7A3F35}@media(max-width:760px){.scope-count{grid-template-columns:1fr}}
+
+.deliverable-ledger{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}.deliverable-ledger>div{display:grid;grid-template-columns:42px 1fr;column-gap:12px;align-items:start;padding:22px;border:1px solid var(--line);border-radius:10px;background:#fff}.deliverable-ledger b{grid-row:1/3;color:var(--gold);font:700 24px/1 var(--display)}.deliverable-ledger strong{font-family:var(--serif);font-size:17px;line-height:1.45}.deliverable-ledger span{margin-top:6px;color:var(--muted);font-size:12px;line-height:1.7}
+.planning-pack{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.planning-pack>div{padding:18px;border-radius:9px;background:#F8F5EF;border:1px solid var(--line)}.planning-pack b{display:block;color:#80693E;font-size:12px;margin-bottom:7px}.planning-pack span{font-size:13px;color:var(--muted);line-height:1.7}
+.partner-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.partner-card{padding:32px 28px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.11)}.partner-card>b{display:block;color:var(--gold);font:600 11px/1 var(--display);letter-spacing:.14em;margin-bottom:14px}.partner-card h3{color:#fff}.partner-card ul,.operation-card ul{margin:16px 0 0;padding:0;list-style:none}.partner-card li{padding:9px 0;border-bottom:1px solid rgba(255,255,255,.09);color:rgba(255,255,255,.72);font-size:14px}.partner-card li::before,.operation-card li::before{content:'—';color:var(--gold);margin-right:9px}.time-chip{display:inline-flex;margin:14px 8px 0 0;padding:8px 11px;border:1px solid rgba(201,169,110,.28);border-radius:999px;color:var(--gold-soft);font-size:11px}.approval-rhythm{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}.approval-rhythm>div{padding:22px;border-radius:10px;background:rgba(201,169,110,.08);border:1px solid rgba(201,169,110,.2)}.approval-rhythm b{display:block;color:var(--gold);margin-bottom:8px}.approval-rhythm span{color:rgba(255,255,255,.7);font-size:13px;line-height:1.7}
+.investment-summary{display:grid;grid-template-columns:.72fr 1.28fr;gap:24px;align-items:center;padding:30px;border-radius:12px;background:var(--navy);color:#fff}.investment-summary small{display:block;color:var(--gold);font:600 11px/1 var(--display);letter-spacing:.14em}.investment-summary strong{display:block;margin:16px 0 7px;font:700 clamp(48px,6vw,72px)/1 var(--display)}.investment-summary span{color:var(--gold-soft);font-size:13px}.investment-summary p{margin:0;color:rgba(255,255,255,.72);font-size:15px}
+.operation-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.operation-card{padding:28px 24px;border-radius:11px;background:#fff;border:1px solid var(--line)}.operation-card>b{display:block;color:#80693E;font:600 11px/1 var(--display);letter-spacing:.13em;margin-bottom:12px}.operation-card li{padding:8px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+@media(max-width:900px){.deliverable-ledger,.planning-pack,.partner-grid,.approval-rhythm,.investment-summary,.operation-grid{grid-template-columns:1fr}}
+@media print{details:not([open])>:not(summary){display:none!important}details.print-open:not([open])>:not(summary){display:block!important}.preview-editor{display:none!important}.actions,.progress{display:none!important}}
 </style>
 </head>
 <body>
-<div class="progress"><div id="progressBar"></div></div>
-<div class="actions"><button onclick="window.print()">PDF / 인쇄</button><button onclick="document.documentElement.requestFullscreen?.()">전체 화면</button></div>
-<section class="hero">
+
+<div class="progress"><div id="progressBar"></div></div><div class="actions"><button onclick="window.print()" type="button">PDF / 인쇄</button><button onclick="document.documentElement.requestFullscreen?.()" type="button">전체 화면</button></div><section class="hero">
 <div class="hero__accent"></div>
-<div class="hero__eyebrow">PEONY × Weplace · 12-Month Sales Infrastructure Program v0.4</div>
-<h1>기업·기관 행사 수주를 중심으로,<br/>웨딩 B2B 가능성까지 검증하는<br/>12개월 영업 기반을 만듭니다.</h1>
-<p class="hero__sub">피오니는 이미 현장 경험과 관계 신뢰를 갖고 있습니다. 이번 제안은 그 신뢰를 처음 보는 실무자도 이해하고 내부에 공유할 수 있는 증거로 바꾸고, 관계로 시작한 프로젝트가 범위와 결과물까지 명확하게 남도록 설계한 12개월 실행안입니다.</p>
-<div class="hero__facts"><span>기업·기관 행사 신규 문의 기반</span><span>웨딩 B2B 사업성·구조 검증</span><span>프로젝트 사례·FAQ·영업 링크</span><span>대표님·직원 반복 업무 절감</span></div>
+<div class="hero__eyebrow">PEONY × Weplace · 12-Month B2B Sales Foundation · Final v0.9</div>
+<h1>피오니의 현장 경험을,<br/>처음 만나는 기업 담당자도 이해하고<br/>문의할 수 있는 영업 기반으로 전환합니다.</h1>
+<p class="hero__sub">기업·기관 행사 사업을 중심으로 대표 경험 정리, 프로젝트 사례 편집, 홈페이지 구축, 문의 구조와 공개 후 운영까지 12개월의 한 흐름으로 연결합니다. 웨딩 B2B는 후속 구축이 필요할 때 바로 판단할 수 있는 기획 기준을 함께 남깁니다.</p>
+<div class="hero__facts"><span>기업행사 영업 기반 구축</span><span>대표 사례 6–8건 목표</span><span>공개 후 운영·개선</span><span>웨딩 후속 구축 기획서 1부</span></div>
 <div class="hero__brand">Mashcore × Weplace</div>
-</section>
-<nav class="toc"><div class="toc__inner"><h2>Contents</h2><ol><li><a href="#s1">1년 뒤 달라질 사업</a></li><li><a href="#s2">투자 회수 시나리오</a></li><li><a href="#s3">두 고객 흐름과 사이트 구조 결정</a></li><li><a href="#s4">12개월 월별 산출물</a></li><li><a href="#s5">일반 홈페이지와 다른 이유 · 왜 Weplace인가</a></li><li><a href="#s5preview">실제 결과물 미리 보기</a></li><li><a href="#s6">매월 확인할 영업 지표</a></li><li><a href="#s7">영상·3D 가시화</a></li><li><a href="#s8">단계별 가격과 결정 게이트</a></li><li><a href="#s9">부록 A · 직원용 범위 설문</a></li><li><a href="#s10">부록 B · LLM 비교 확인</a></li><li><a href="#s11">다음 결정</a></li></ol></div></nav>
-<section class="section" id="s1"><div class="inner">
+</section><nav class="toc"><div class="toc__inner"><h2>Contents</h2><ol>
+<li><a href="#s1">1년 뒤 달라질 영업 구조</a></li>
+<li><a href="#s3">이번 계약의 범위와 실제 산출물</a></li>
+<li><a href="#s4">12개월 실행 흐름</a></li>
+<li><a href="#s5preview">실제 결과물 미리 보기</a></li>
+<li><a href="#s5">왜 Weplace인가</a></li>
+<li><a href="#s6">매월 확인할 영업 지표</a></li>
+<li><a href="#s7">피오니와 Weplace의 협업 방식</a></li>
+<li><a href="#s8">투자와 분기별 판단</a></li>
+<li><a href="#s9">운영·유지보수·인수인계</a></li>
+<li><a href="#s11">다음 결정</a></li>
+</ol></div></nav><section class="section" id="s1"><div class="inner">
 <div class="label"><span class="num">01</span><span class="tag">Business Outcome</span></div>
 <h2>1년 뒤 피오니는<br/>온라인에서도 영업을 시작할 수 있어야 합니다.</h2>
 <div class="metric-grid">
-<div class="metric-card"><b>NEW EVENT LEADS</b><strong>기업·기관 행사 문의 채널</strong><p>소개가 없어도 행사 담당자가 검색으로 피오니를 발견하고, 유사 프로젝트를 확인한 뒤 상담을 시작합니다.</p></div>
-<div class="metric-card"><b>WEDDING B2B LEADS</b><strong>웨딩 B2B 가능성 검증</strong><p>웨딩홀·호텔·플래너가 어떤 자료를 보고 상담을 시작하는지 검증한 뒤, 별도 사이트·전문 경로·아카이브 중 적절한 구조를 결정합니다.</p></div>
-<div class="metric-card"><b>SALES ASSETS</b><strong>수주에 쓰이는 프로젝트 자료</strong><p>사진을 보관하는 데서 끝내지 않고, 고객 요청·피오니 역할·현장 대응·결과가 있는 사례 링크로 정리합니다.</p></div>
-<div class="metric-card"><b>TIME RETURNED</b><strong>대표님과 직원의 영업시간 확보</strong><p>반복 설명, 자료 검색, 회사소개서 수정과 기초 문의 대응에 쓰는 시간을 줄입니다.</p></div>
+<div class="metric-card"><b>DISCOVERY</b><strong>처음 보는 담당자의 발견</strong><p>소개가 없어도 기업·기관 담당자가 검색으로 피오니를 발견하고, 필요한 사업 범위와 유사 경험을 확인합니다.</p></div>
+<div class="metric-card"><b>PROOF</b><strong>내부에 공유할 수 있는 증거</strong><p>사진을 보관하는 데서 끝내지 않고 고객 요청, 피오니 역할, 현장 대응과 결과가 있는 사례 주소로 정리합니다.</p></div>
+<div class="metric-card"><b>CONTACT</b><strong>조건이 정리된 상담 시작</strong><p>행사 목적·일정·장소·인원·필요 범위를 문의 전에 정리해 반복 확인을 줄입니다.</p></div>
+<div class="metric-card"><b>CONTINUITY</b><strong>다음 계약으로 이어지는 축적</strong><p>새 프로젝트가 끝날 때마다 사례와 FAQ로 남아 직원이 같은 기준으로 영업할 수 있게 합니다.</p></div>
 </div>
-<div class="outcome-line"><div><h3>현재</h3><p>경쟁력과 프로젝트 자료가 대표님의 설명, 직원의 기억과 기존 거래처 관계 안에 흩어져 있습니다.</p></div><div class="outcome-arrow">→</div><div><h3>12개월 후</h3><p>기업행사 고객은 필요한 사례를 보고 문의하고, 웨딩 B2B는 실제 사업 우선순위에 맞는 경로로 정리됩니다. 새 프로젝트는 다음 수주에 쓰일 자료로 계속 쌓입니다.</p></div></div>
-<div class="insight"><b>성과를 확인하는 방법</b>첫 달에 현재 문의 경로, 제안서 작성 시간, 프로젝트 자료 수와 대표님의 반복 업무시간을 확인합니다. 이후 분기별 목표를 합의하고 매월 같은 기준으로 비교합니다. 문의와 수주는 보장값으로 약속하지 않고, 실제 수치로 관리합니다.</div>
-</div></section>
-<section class="section paper" id="s2"><div class="inner">
-<div class="label"><span class="num">02</span><span class="tag">Return Scenario</span></div>
-<h2>1억 원이 넘는 투자가 맞는지,<br/>피오니의 실제 수주 이익으로 계산합니다.</h2>
-<p>홈페이지가 계약을 자동으로 만들어준다고 약속하지 않습니다. 대신 기업행사 수주, 웨딩 B2B 컨설팅 수주와 절약되는 업무시간을 입력해 투자 회수에 필요한 조건을 직접 확인합니다.</p>
-<div class="roi">
-<div class="roi-panel"><h3>투자 회수 계산</h3><p style="color:var(--muted);font-size:13px">매출이 아니라 프로젝트별 변동비를 제외한 기여이익을 입력하는 편이 정확합니다.</p>
-<div class="roi-fields">
-<div class="roi-field"><label>총 투자액</label><input id="roiInvestment" min="0" step="1000000" type="number" value="132000000"/></div>
-<div class="roi-field"><label>기업행사 1건 평균 기여이익</label><input id="eventMargin" min="0" placeholder="예: 30000000" step="1000000" type="number"/></div>
-<div class="roi-field"><label>연간 추가 기업행사 수주 건수</label><input id="eventDeals" min="0" placeholder="예: 3" step="1" type="number"/></div>
-<div class="roi-field"><label>웨딩 B2B 1건 평균 기여이익</label><input id="weddingMargin" min="0" placeholder="예: 15000000" step="1000000" type="number"/></div>
-<div class="roi-field"><label>연간 추가 웨딩 B2B 수주 건수</label><input id="weddingDeals" min="0" placeholder="예: 4" step="1" type="number"/></div>
-<div class="roi-field"><label>월 절약 예상 업무시간</label><input id="savedHoursRoi" min="0" placeholder="예: 16" step="1" type="number"/></div>
-<div class="roi-field"><label>대표·핵심인력 시간당 내부가치</label><input id="hourValue" min="0" placeholder="예: 150000" step="10000" type="number"/></div>
-</div>
-<button class="btn gold" onclick="calculateROI()" style="margin-top:22px">회수 시나리오 계산</button>
-</div>
-<div class="roi-result"><small>ESTIMATED ANNUAL VALUE</small><strong id="roiTotal">입력 대기</strong><p id="roiSummary">김광호 대표님과 내부 직원의 실제 숫자를 입력하면 투자액 대비 회수 비율을 보여드립니다.</p><div class="roi-breakdown" id="roiBreakdown">현재 문서의 금액은 가설입니다. 대표 인터뷰와 범위 설문 후 최종 계약 금액으로 다시 계산합니다.</div></div>
-</div>
-<div class="insight"><b>대표님께 필요한 질문</b>기업행사 한 건과 웨딩 B2B 컨설팅 한 건에서 실제로 남는 금액은 얼마인지, 연간 몇 건의 추가 수주가 발생하면 투자비를 회수하는지 확인합니다. 이 계산이 먼저 서야 최종 금액도 납득할 수 있습니다.</div>
-</div></section>
-<section class="section" id="s3"><div class="inner">
-<div class="label"><span class="num">03</span><span class="tag">Buyer Paths First</span></div>
-<h2>분리해야 하는 것은 먼저 ‘고객의 질문’입니다.<br/>사이트 개수는 대표 인터뷰 후 결정합니다.</h2>
-<table class="reason-table"><thead><tr><th>구분</th><th>기업·기관 행사 고객 흐름</th><th>웨딩 B2B 고객 흐름</th></tr></thead><tbody>
-<tr><td>주요 고객</td><td>기업 마케팅·홍보, 총무·경영지원, 공공기관·협회 담당자</td><td>웨딩홀·호텔, 예식장 운영사, 플래너와 웨딩업체</td></tr>
-<tr><td>찾는 정보</td><td>유사 행사 경험, 피오니 담당 범위, 일정·현장 대응과 운영 안정성</td><td>공간이 어떻게 달라지는지, 디자인 제안 범위, 사진·도면 전달 방법</td></tr>
-<tr><td>핵심 증거</td><td>프로젝트 조건·역할·설치·리허설·현장 대응·완성 결과</td><td>공간 분석, 디자인 방향, 3D 시안과 실제 제작·설치 연결 가능성</td></tr>
-<tr><td>문의 행동</td><td>행사 날짜·장소·인원·필요 범위를 정리해 상담</td><td>공간 사진·도면·예산·원하는 분위기를 보내 검토 요청</td></tr>
-</tbody></table>
+<div class="outcome-line"><div><h3>현재</h3><p>피오니의 경쟁력과 프로젝트 자료가 대표님의 설명, 직원의 기억과 여러 폴더 안에 흩어져 있습니다.</p></div><div class="outcome-arrow">→</div><div><h3>12개월 후</h3><p>고객은 실제 사례를 보고 문의하고, 직원은 같은 링크로 설명하며, 새 프로젝트는 다음 수주에 쓰일 자료로 남습니다.</p></div></div>
+<div class="bridge-note"><b>바꾸려는 것은 피오니의 방식이 아니라, 그 방식이 전달되는 경로입니다.</b><p>지금까지는 관계와 대표님의 설명이 신뢰를 전달해 왔습니다. 앞으로는 대표님이 직접 설명하기 전에도 처음 보는 담당자가 그 신뢰의 근거를 먼저 확인할 수 있게 합니다.</p></div>
+<div class="insight"><b>성과 확인 기준</b>첫 달에 현재 문의 경로, 제안 준비시간과 보유 자료를 기록합니다. 이후 실제 문의·제안·수주, 직원의 사용과 자료 준비시간 변화를 같은 기준으로 확인해 다음 작업을 조정합니다.</div>
+</div></section><section class="section paper" id="s3"><div class="inner">
+<div class="label"><span class="num">02</span><span class="tag">Scope &amp; Deliverables</span></div>
+<h2>이번 계약은 기업행사 영업 기반을 실제로 완성하고,<br/>웨딩의 다음 구축 기준까지 남깁니다.</h2>
+<p>가격을 홈페이지 개수로 계산하지 않습니다. 사업 정리, 사례 편집, 웹 구축, 문의 구조, 공개 후 운영과 다음 프로젝트의 자산화까지 하나의 기본 계약으로 묶습니다.</p>
 <div class="arch-grid">
-<div class="arch-card"><span class="status-pill decision">OPTION A</span><b style="margin-top:14px">ONE MASTER SITE</b><h3>하나의 회사 사이트 + 두 전문 경로</h3><p>회사 신뢰와 운영 비용을 한곳에 모으고, 기업행사와 웨딩의 랜딩·사례·문의만 분리합니다.</p></div>
-<div class="arch-card recommended"><span class="status-pill working">CURRENT RECOMMENDATION</span><b style="margin-top:14px">PHASED DECISION</b><h3>기업행사 먼저 공개 → 웨딩 구조 결정</h3><p>기업행사 사이트를 먼저 사용한 뒤, 웨딩의 매출 의지·자료·문의 반응을 보고 서브사이트 또는 별도 사이트를 정합니다.</p></div>
-<div class="arch-card"><span class="status-pill decision">OPTION B</span><b style="margin-top:14px">TWO SPECIALIST SITES</b><h3>독립 사이트 2개</h3><p>두 사업의 고객·브랜드·운영 책임이 실제로 분리될 때 선택합니다. 검색 논리만으로 먼저 확정하지 않습니다.</p></div>
+<div class="arch-card recommended"><span class="status-pill working">BUILD &amp; LAUNCH</span><b style="margin-top:14px">EVENT SALES SURFACE</b><h3>기업·기관 행사 영업 기반</h3><p>기업행사 홈페이지를 실제로 디자인·개발·공개하고, 직원이 상담과 제안에서 사용할 수 있도록 운영합니다.</p></div>
+<div class="arch-card"><span class="status-pill confirmed">OPERATE &amp; ACCUMULATE</span><b style="margin-top:14px">12-MONTH OPERATION</b><h3>사례·FAQ·문의 흐름의 축적</h3><p>공개 이후 고객 반응과 직원 사용을 확인하며 사례, 문구, 문의 구조와 검색 기본을 지속적으로 보정합니다.</p></div>
+<div class="arch-card"><span class="status-pill decision">PREPARE NEXT</span><b style="margin-top:14px">WEDDING BLUEPRINT</b><h3>웨딩 후속 구축 기획서</h3><p>후속 구축을 결정할 때 다시 처음부터 조사하지 않도록 고객 흐름, 사이트맵, 콘텐츠와 핵심 화면 기준을 문서로 남깁니다.</p></div>
 </div>
-<div class="insight"><b>현재 수정한 판단</b>두 고객의 검색 의도와 문의 흐름이 다르다는 진단은 유효합니다. 다만 웨딩 사업의 향후 위치가 아직 TO_CONFIRM이므로, ‘홈페이지 2개’를 계약 전제처럼 쓰는 것은 이릅니다. 먼저 고객 흐름을 분리하고, 사이트 구조는 김광호 대표님의 현재 사업 의지와 자료 상태를 확인한 뒤 DECIDED로 전환합니다.</div>
-</div></section>
-<section class="section navy" id="s4"><div class="inner">
-<div class="label"><span class="num">04</span><span class="tag">12-Month Delivery Map</span></div>
-<h2>1년은 홈페이지를 늦게 만들기 위한 기간이 아니라,<br/>매달 다음 계약에 남는 결과물을 만드는 기간입니다.</h2>
-<div class="timeline4">
-<div class="phase"><em>Q1</em><h3>사실·증거 기준</h3><p>대표 인터뷰, 사업 우선순위, 프로젝트 공개 권한, 첫 사례와 Hero 방향을 확정합니다.</p></div>
-<div class="phase"><em>Q2</em><h3>기업행사 공개</h3><p>핵심 사이트와 Event Brief를 공개하고 실제 문의·영업 사용 반응을 확인합니다.</p></div>
-<div class="phase"><em>Q3</em><h3>사례·검색 확장</h3><p>프로젝트 사례, FAQ, 서비스 페이지를 축적하고 웨딩 B2B 구조를 결정합니다.</p></div>
-<div class="phase"><em>Q4</em><h3>선택 사업 구축·정착</h3><p>결정된 웨딩 경로와 3D 범위를 구축하고, 두 고객 흐름의 운영 기준을 정리합니다.</p></div>
+<h3 style="margin-top:48px">12개월 뒤 실제로 남는 결과물</h3>
+<div class="deliverable-ledger">
+<div><b>01</b><strong>기업행사 핵심 홈페이지</strong><span>Home · Services · Projects · Process · FAQ · Event Brief</span></div>
+<div><b>02</b><strong>대표 사례 6–8건 목표</strong><span>조건 · 역할 · 대응 · 결과가 있는 독립 사례 주소</span></div>
+<div><b>03</b><strong>초기 FAQ 12–20개 목표</strong><span>견적·답사·반입·리허설·현장 준비 질문</span></div>
+<div><b>04</b><strong>Hero·시각 체계 1식</strong><span>실제 영상 중심 또는 검증된 대체안</span></div>
+<div><b>05</b><strong>Event Brief 1식</strong><span>상담 전 행사 조건을 정리하는 문의 흐름</span></div>
+<div><b>06</b><strong>월간 영업 신호 보고 12회</strong><span>문의 · 제안 · 사용 · 다음 수정 기준</span></div>
+<div><b>07</b><strong>웨딩 후속 구축 기획서 1부</strong><span>사이트맵 · 콘텐츠 목록 · 핵심 화면 와이어프레임</span></div>
+<div><b>08</b><strong>운영·인수인계 자료 1식</strong><span>등록 기준 · 계정 · 소스 · 운영 가이드</span></div>
 </div>
-<div class="month-matrix">
-<div class="month-card"><b>M01</b><strong>사업·수주 기준선</strong><p>대표 인터뷰 1회 · 핵심 사실 파일 · 현재 문의·제안시간 기준선 · 결정 로그</p></div>
-<div class="month-card"><b>M02</b><strong>증거 선별</strong><p>프로젝트 인벤토리 · 공개권한 표 · 대표 사례 3건 구조 · Hero Prototype</p></div>
-<div class="month-card"><b>M03</b><strong>구조·디자인 확정</strong><p>정보구조 · 모바일 흐름 · 서비스 문장 · 문의 입력항목 · 기술 기준</p></div>
-<div class="month-card"><b>M04</b><strong>기업행사 베타</strong><p>Home · Services · Projects · Process · FAQ · Event Brief 베타 공개</p></div>
-<div class="month-card"><b>M05</b><strong>사례 1차 확장</strong><p>초기 사례 6–8건 목표 · 실제 영상 편집 · 내부 공유 링크 · 검색 기본 구조</p></div>
-<div class="month-card"><b>M06</b><strong>첫 사용 점검</strong><p>문의 품질 · 직원 사용 · 모바일 이탈 · 제안 준비시간 · 우선 수정 1–2개</p></div>
-<div class="month-card"><b>M07</b><strong>웨딩 사업 결정</strong><p>매출 의지 · 자료 상태 · 고객 경로 · One Site / Subsite / Separate 결정</p></div>
-<div class="month-card"><b>M08</b><strong>웨딩·공간 설계</strong><p>공간 접수 폼 · 사례 구조 · 3D 범위 · 첫 화면 방향 · 상담 시나리오</p></div>
-<div class="month-card"><b>M09</b><strong>선택 경로 베타</strong><p>결정된 구조의 페이지 또는 사이트 · 대표 공간 1개 Prototype</p></div>
-<div class="month-card"><b>M10</b><strong>검색·FAQ 확장</strong><p>서비스 질문 · 현장 준비 FAQ · 사례 연결 · 내부 보고용 PDF/링크</p></div>
-<div class="month-card"><b>M11</b><strong>운영 기준 정착</strong><p>새 프로젝트 등록 방식 · 사진 요청표 · 승인 흐름 · 월간 보고 템플릿</p></div>
-<div class="month-card"><b>M12</b><strong>연간 판단</strong><p>문의·제안·수주·시간·자산 변화 · 다음 연도 유지·확장·제품화 결정</p></div>
+<details class="appendix compact-details"><summary>웨딩 후속 구축 기획서의 구체적 구성 보기</summary><div class="appendix__body"><div class="planning-pack" style="margin-top:24px">
+<div><b>고객 구조</b><span>핵심 고객과 문의 전 확인 질문 1식</span></div><div><b>사이트 구조</b><span>권장 구조 1안과 사이트맵 1식</span></div><div><b>자료 기준</b><span>사진·도면·사례·콘텐츠 목록 1식</span></div><div><b>핵심 화면</b><span>Home · Project/Space · Consultation 와이어프레임 3종</span></div><div><b>공통 기반</b><span>기업행사 사이트와 공유할 디자인·데이터·검색 기준</span></div><div><b>후속 판단</b><span>별도 구축 시 범위·일정·결정 항목</span></div>
+</div><div class="insight"><b>범위 경계</b>웨딩 홈페이지의 실제 디자인·개발·배포와 3D 제작은 이번 기본 계약에 포함하지 않으며, 후속 구축이 결정될 때 별도 작업범위서와 견적으로 진행합니다.</div></div></details>
+<details class="appendix compact-details"><summary>기업행사와 웨딩 고객 흐름 비교 보기</summary><div class="appendix__body"><table class="reason-table" style="margin-top:24px"><thead><tr><th>구분</th><th>기업·기관 행사</th><th>웨딩 B2B</th></tr></thead><tbody>
+<tr><td>주요 고객</td><td>기업 홍보·마케팅, 총무·경영지원, 공공기관·협회 담당자</td><td>웨딩홀·호텔, 예식장 운영사, 플래너와 웨딩업체</td></tr>
+<tr><td>찾는 정보</td><td>유사 행사 경험, 담당 범위, 일정과 현장 대응</td><td>공간 변화, 디자인 범위, 사진·도면 전달 방식</td></tr>
+<tr><td>핵심 증거</td><td>조건·역할·설치·리허설·대응·완성 결과</td><td>공간 분석, 디자인 방향과 제작·설치 연결 가능성</td></tr>
+<tr><td>문의 행동</td><td>날짜·장소·인원·필요 범위를 정리해 상담</td><td>공간 자료·예산·원하는 분위기를 보내 검토 요청</td></tr>
+</tbody></table></div></details>
+<details class="appendix compact-details"><summary>Hero·영상 적용 범위 보기</summary><div class="appendix__body"><div class="roadmap" style="margin-top:24px"><div class="road"><div class="road__tag">01 · ACTUAL</div><strong>실제 현장 자료</strong><p>설치·리허설·완성 영상을 우선 사용합니다.</p></div><div class="road"><div class="road__tag">02 · EDIT</div><strong>Video First</strong><p>6–10초 Hero와 프로젝트 사례에 맞게 편집합니다.</p></div><div class="road"><div class="road__tag">03 · OPTIONAL</div><strong>Concept Support</strong><p>필요한 장면만 보강하고 생성 장면은 실제 사례와 구분합니다.</p></div></div></div></details>
+</div></section><section class="section navy" id="s4"><div class="inner">
+<div class="label"><span class="num">03</span><span class="tag">12-Month Delivery Map</span></div>
+<h2>기준을 정리하고, 공개하고,<br/>실제 사용하며 운영 기준으로 남깁니다.</h2>
+<p class="section-lead-light">각 분기는 앞선 결과를 확인한 뒤 다음 우선순위를 정합니다. 월별 항목은 방향이 아니라 확인 가능한 결과물 기준으로 정리했습니다.</p>
+<div class="quarter-stack">
+<div class="quarter-row"><div class="quarter-head"><em>Q1</em><strong>기준과 첫 검증물</strong><span>사업·자료·첫 화면의 기준을 맞춥니다.</span></div><div class="quarter-months">
+<div class="month-card"><b>M01</b><strong>사업 기준선</strong><p>대표 인터뷰 1–2회 · 핵심 사실표 · 현재 문의·제안 준비시간 기록</p></div><div class="month-arrow">→</div>
+<div class="month-card"><b>M02</b><strong>첫 증거</strong><p>프로젝트 인벤토리 · 공개권한표 · 첫 사례 1건 · Hero Prototype 1안</p></div><div class="month-arrow">→</div>
+<div class="month-card"><b>M03</b><strong>구조 확정</strong><p>사이트맵 · 핵심 화면 · 서비스 문장 · Event Brief 항목 확정</p></div></div></div>
+<div class="quarter-down">↓</div>
+<div class="quarter-row"><div class="quarter-head"><em>Q2</em><strong>기업행사 공개</strong><span>직원이 실제로 사용할 첫 사이트를 엽니다.</span></div><div class="quarter-months">
+<div class="month-card"><b>M04</b><strong>베타 공개</strong><p>Home · Services · Projects · Process · FAQ · Event Brief</p></div><div class="month-arrow">→</div>
+<div class="month-card"><b>M05</b><strong>초기 사례·검색</strong><p>대표 사례 4–6건 우선 공개 · 실제 영상 · 분석·검색 기본 설정</p></div><div class="month-arrow">→</div>
+<div class="month-card"><b>M06</b><strong>첫 사용 개선</strong><p>직원 사용 인터뷰 1회 · 모바일 CTA · 문의폼 · 우선 화면 1차 보정</p></div></div></div>
+<div class="quarter-down">↓</div>
+<div class="quarter-row"><div class="quarter-head"><em>Q3</em><strong>실제 사용과 다음 구조</strong><span>기업행사 사이트를 보정하고 웨딩 후속 기준을 남깁니다.</span></div><div class="quarter-months">
+<div class="month-card"><b>M07</b><strong>공개 후 개선</strong><p>문의폼 1차 개선 · 모바일 흐름 보정 · 사례 1–2건 추가</p></div><div class="month-arrow">→</div>
+<div class="month-card"><b>M08</b><strong>웨딩 구조 정리</strong><p>고객 흐름 1식 · 자료 목록 1식 · 사이트맵 1안</p></div><div class="month-arrow">→</div>
+<div class="month-card"><b>M09</b><strong>후속 구축 기획서</strong><p>핵심 화면 와이어프레임 3종 · 별도 범위·일정 판단표</p></div></div></div>
+<div class="quarter-down">↓</div>
+<div class="quarter-row"><div class="quarter-head"><em>Q4</em><strong>운영과 인수인계 기준</strong><span>다음 해에도 반복할 수 있는 방식으로 남깁니다.</span></div><div class="quarter-months">
+<div class="month-card"><b>M10</b><strong>FAQ·공유 자료</strong><p>FAQ 12–20개 누적 목표 · 서비스–사례 연결 · 대표 사례 묶음</p></div><div class="month-arrow">→</div>
+<div class="month-card"><b>M11</b><strong>등록·승인 매뉴얼</strong><p>사례 접수 양식 · 사진 요청표 · 공개 승인 기준 · 보고 템플릿</p></div><div class="month-arrow">→</div>
+<div class="month-card"><b>M12</b><strong>연간 판단·인수인계</strong><p>연간 보고 · 계정·소스·데이터 · 운영 가이드 · 다음 해 선택안</p></div></div></div>
 </div>
-<div class="output-totals">
-<div class="output-total"><b>6–8</b><span>기업행사 초기 대표 사례 목표</span></div>
-<div class="output-total"><b>1–2/M</b><span>자료가 확보될 때 월 사례 편집 범위</span></div>
-<div class="output-total"><b>12–20</b><span>초기 실제 FAQ 목표 범위</span></div>
-<div class="output-total"><b>1</b><span>대표 공간 제한형 3D Prototype</span></div>
-<div class="output-total"><b>12</b><span>월간 결과·판단 기록</span></div>
+<div class="insight"><b>수량 적용 기준</b>사례와 콘텐츠 수량은 원본 자료, 고객사 공개권한과 승인 속도에 따라 조정합니다. 자료 미제공이나 승인 지연에 따른 일정 이동 기준은 최종 작업범위서에 명시합니다.</div>
+</div></section><section class="section" id="s5preview"><div class="inner">
+<div class="label"><span class="num">04</span><span class="tag">Output Preview</span></div>
+<h2>계약 후 무엇이 생기는지,<br/>직접 입력해 화면으로 확인합니다.</h2>
+<p>아래는 최종 디자인이 아니라 결과물의 역할을 이해하기 위한 작동 예시입니다. 프로젝트명·장소·인원·역할과 사진을 넣으면 첫 화면과 사례 화면이 즉시 바뀝니다.</p>
+<details class="appendix preview-editor"><summary>실제 프로젝트 정보로 미리보기 바꿔보기</summary><div class="appendix__body">
+<div class="preview-form" style="margin-top:24px">
+<div class="field"><label for="previewProjectName">프로젝트명</label><input id="previewProjectName" type="text" value="정기총회"/></div>
+<div class="field"><label for="previewLocation">지역</label><input id="previewLocation" type="text" value="서울"/></div>
+<div class="field"><label for="previewYear">연도</label><input id="previewYear" type="text" value="2025"/></div>
+<div class="field"><label for="previewPeople">참석 규모</label><input id="previewPeople" type="text" value="800명"/></div>
+<div class="field"><label for="previewRole">피오니 역할</label><input id="previewRole" type="text" value="기획–운영"/></div>
+<div class="field"><label for="previewVenue">장소 유형</label><input id="previewVenue" type="text" value="호텔 볼룸"/></div>
+<div class="field full"><label for="previewHeadline">첫 화면 문장</label><input id="previewHeadline" type="text" value="기획부터 현장까지, 복잡한 행사를 하나의 흐름으로."/></div>
+<div class="field full"><label for="previewDescription">사례 설명</label><textarea id="previewDescription">고객 요청, 피오니 담당 범위, 현장 변수와 대응이 사진 사이에 함께 들어갑니다.</textarea></div>
+<div class="field full"><label for="previewImage">현장 사진 1장</label><input accept="image/*" id="previewImage" type="file"/><small class="field-help">사진은 현재 브라우저 안에서만 미리 보이며 서버로 전송되지 않습니다.</small></div>
 </div>
-<div class="insight"><b>수량은 약속값이 아니라 WORKING RANGE입니다.</b>원본 자료, 고객사 공개권한, 승인 속도와 촬영 필요 여부에 따라 달라집니다. 최종 계약서에서는 ‘무엇을 몇 개’뿐 아니라 자료 미제공·승인 지연 시 일정이 어떻게 이동하는지 함께 고정합니다.</div>
-</div></section>
-<section class="section paper" id="s5"><div class="inner">
+<div class="builder__actions preview-actions"><button class="btn gold" onclick="applyPreview()" type="button">미리보기 반영</button><button class="btn ghost" onclick="resetPreview()" type="button">예시로 되돌리기</button></div>
+</div></details>
+<div class="screen-grid">
+<div class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>peony · home</span></div><div class="screen dark-screen"><div class="screen-kicker">HOME · FEEL → PROOF</div><h3 id="previewHeroTitle">기획부터 현장까지,<br/>복잡한 행사를 하나의 흐름으로.</h3><div class="mock-stage" id="previewStage"></div><span class="mock-cta">프로젝트 보기</span><span class="mock-cta" style="background:#fff">행사 준비 상담</span></div></div>
+<div class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>peony · selected project</span></div><div class="screen"><div class="screen-kicker">SELECTED PROJECT</div><h3 id="previewProjectTitle">정기총회 · 서울 · 2025</h3><div class="project-photo" id="previewProjectPhoto"><span>현장 사진 미리보기</span></div><div class="project-meta"><div><b>CONDITION</b><span id="previewPeopleOut">800명</span></div><div><b>ROLE</b><span id="previewRoleOut">기획–운영</span></div><div><b>VENUE</b><span id="previewVenueOut">호텔 볼룸</span></div></div><p id="previewDescriptionOut">고객 요청, 피오니 담당 범위, 현장 변수와 대응이 사진 사이에 함께 들어갑니다.</p><div class="case-flow"><div>요청<br/><b>Before</b></div><div>기획<br/><b>Plan</b></div><div>대응<br/><b>Field</b></div><div>완성<br/><b>Result</b></div></div></div></div>
+<div class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>peony · event brief</span></div><div class="screen"><div class="screen-kicker">CONTACT · LESS BACK-AND-FORTH</div><h3>행사 준비 정보를<br/>문의 전에 한 번 정리합니다.</h3><div class="form-mini"><div>행사 목적</div><div>예정 날짜</div><div>장소·지역</div><div>예상 인원</div><div class="wide">필요한 범위 / 현재 준비 상태</div><button type="button">상담 준비 내용 보내기</button></div></div></div>
+<div class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>weplace · monthly report</span></div><div class="screen"><div class="screen-kicker">MONTHLY BUSINESS SIGNAL</div><h3>제작 목록보다<br/>영업에서 남은 변화를 봅니다.</h3><div class="dashboard-mini"><div><b>문의</b><span>채널·유효도</span></div><div><b>제안</b><span>견적·미팅 연결</span></div><div><b>시간</b><span>자료 준비 절감</span></div><div><b>자산</b><span>사례·FAQ 누적</span></div></div></div></div>
+</div>
+<div class="insight"><b>이 미리보기의 목적</b>‘영업 자산’이라는 추상어를 첫 화면, 프로젝트 주소, 문의 폼, 월간 보고서처럼 실제로 전달받고 사용하는 물건으로 바꾸는 것입니다.</div>
+</div></section><section class="section paper" id="s5"><div class="inner">
 <div class="label"><span class="num">05</span><span class="tag">Why This Program · Why Weplace</span></div>
-<h2>1,000만 원대 홈페이지와 다른 이유는<br/>화면 수가 아니라 책임의 길이입니다.</h2>
+<h2>일반 홈페이지와 다른 이유는<br/>화면 수가 아니라 책임의 길이입니다.</h2>
 <div class="program-compare">
-<div class="program-box"><b>GENERAL WEBSITE BUILD</b><h3>제작하고 넘깁니다.</h3><p>기획안 수령 → 디자인 → 개발 → 검수 → 납품. 회사 내부에 정리된 문장과 자료가 이미 있을 때 효율적입니다.</p><p><strong>완료 기준:</strong> 사이트 공개</p></div>
+<div class="program-box"><b>GENERAL WEBSITE BUILD</b><h3>정리된 자료를 바탕으로 제작합니다.</h3><p>기획안 수령 → 디자인 → 개발 → 검수 → 납품. 회사 내부에 문장과 자료가 이미 정리되어 있고, 공개 이후 운영을 직접 맡을 수 있을 때 효율적입니다.</p><p><strong>완료 기준:</strong> 사이트 공개</p></div>
 <div class="program-arrow">≠</div>
 <div class="program-box featured"><b>PEONY 12-MONTH PROGRAM</b><h3>사업을 읽고, 증거를 만들고, 실제 영업에서 고칩니다.</h3><p>대표 인터뷰 → 사실 확인 → 프로젝트 편집 → 사이트 → 문의 데이터 → 월간 운영 → 다음 사례 축적.</p><p><strong>완료 기준:</strong> 사이트가 공개되고, 직원이 쓰며, 새 프로젝트가 다시 자산으로 남는 상태</p></div>
 </div>
 <div class="method-flow">
 <div class="method-step"><b>01</b><span>대표 경험 인터뷰</span></div><div class="method-step"><b>02</b><span>사업·고객 질문 구조</span></div><div class="method-step"><b>03</b><span>사례·증거 편집</span></div><div class="method-step"><b>04</b><span>웹·문의 구축</span></div><div class="method-step"><b>05</b><span>실제 사용 관찰</span></div><div class="method-step"><b>06</b><span>월간 수정·축적</span></div>
 </div>
-<h3 style="margin-top:42px">Weplace의 증명은 ‘행사 업계 00개 분석’ 같은 숫자를 만들어내는 것이 아니라,<br/>피오니를 위해 이미 시작한 작업과 계약 전 검증물로 보여드립니다.</h3>
+<h3 style="margin-top:42px">Weplace의 증명은 과장된 숫자가 아니라,<br/>피오니를 위해 이미 시작한 작업과 계약 전 검증물로 보여드립니다.</h3>
 <div class="evidence-grid">
-<div class="evidence-item"><span class="status-pill confirmed">PREPARED</span><h3>피오니 전용 기준 파일</h3><p>기업 사실, 사업 영역, 포트폴리오, 인터뷰, 3D 스토리보드, 의사결정 기록을 분리해 관리합니다.</p></div>
-<div class="evidence-item"><span class="status-pill confirmed">PREPARED</span><h3>대표 인터뷰 시스템</h3><p>일반 회사소개가 아니라 수익 사업·원하는 문의·고객 불안·직접 책임 범위를 38개 질문으로 확인합니다.</p></div>
-<div class="evidence-item"><span class="status-pill working">BEFORE SCOPE LOCK</span><h3>첫 사례 페이지</h3><p>실제 프로젝트 1건을 조건·역할·대응·결과가 보이는 화면으로 먼저 만들어 품질 기준을 맞춥니다.</p></div>
-<div class="evidence-item"><span class="status-pill working">BEFORE SCOPE LOCK</span><h3>Hero·기술 Prototype</h3><p>영상·3D가 실제 수행 규모를 과장하지 않고 모바일에서 작동하는지 확인한 뒤 최종 깊이를 정합니다.</p></div>
+<div class="evidence-item"><span class="status-pill confirmed">사전 준비 완료</span><h3>피오니 전용 기준 파일</h3><p>기업 사실, 사업 영역, 포트폴리오, 인터뷰, 3D 스토리보드, 의사결정 기록을 분리해 관리합니다.</p></div>
+<div class="evidence-item"><span class="status-pill confirmed">사전 준비 완료</span><h3>대표 인터뷰 시스템</h3><p>회사소개보다 수익 사업·원하는 문의·고객 불안·직접 책임 범위를 확인합니다.</p></div>
+<div class="evidence-item"><span class="status-pill working">범위 확정 전 검증</span><h3>첫 사례 페이지</h3><p>실제 프로젝트 1건을 조건·역할·대응·결과가 보이는 화면으로 먼저 만들어 품질 기준을 맞춥니다.</p></div>
+<div class="evidence-item"><span class="status-pill working">범위 확정 전 검증</span><h3>Hero·기술 Prototype</h3><p>영상·3D가 실제 수행 규모를 과장하지 않고 모바일에서 작동하는지 확인한 뒤 최종 깊이를 정합니다.</p></div>
 </div>
+<details class="appendix compact-details"><summary>실제 담당 역할과 검증 게이트 보기</summary><div class="appendix__body">
 <div class="compact-team" style="margin-top:24px">
-<div><b>PROJECT LEADER</b><h3>최규현 Charlie</h3><p>김광호 대표님 인터뷰, 고객의 판단 흐름, 사이트 구조, 사례 편집과 제안 문장을 하나의 기준으로 총괄합니다.</p></div>
+<div><b>PROJECT LEAD</b><h3>최규현 Charlie</h3><p>대표 인터뷰, 고객 판단 흐름, 사이트 구조, 사례 편집과 제안 문장을 하나의 기준으로 총괄합니다.</p></div>
 <div><b>BUILD &amp; DATA</b><h3>기술·배포·측정</h3><p>GitHub, 배포, 문의 저장, 모바일 성능, 영상·3D 삽입과 데이터 기준을 실제 웹으로 연결합니다.</p></div>
-<div><b>OPERATION</b><h3>자료·승인·운영</h3><p>프로젝트 자료 요청, 공개 승인, 사례 업데이트, 월간 보고와 다음 달 우선순위를 반복 관리합니다.</p></div>
+<div><b>OPERATION</b><h3>자료·승인·운영</h3><p>자료 요청, 공개 승인, 사례 업데이트, 월간 보고와 다음 달 우선순위를 관리합니다.</p></div>
 </div>
-<div class="gate-grid">
-<div class="gate"><b>GATE 01</b><p>대표 인터뷰와 사업 우선순위가 합의되었는가</p></div><div class="gate"><b>GATE 02</b><p>첫 사례와 Hero Prototype이 피오니의 실제 수준을 보여주는가</p></div><div class="gate"><b>GATE 03</b><p>기업행사 베타가 직원 영업에 실제로 쓰이는가</p></div><div class="gate"><b>GATE 04</b><p>웨딩을 독립 사이트로 확장할 근거가 생겼는가</p></div>
+<div class="gate-grid" style="margin-top:22px">
+<div><b>GATE 01</b><span>대표 인터뷰와 사업 우선순위가 합의되었는가</span></div>
+<div><b>GATE 02</b><span>첫 사례와 Hero Prototype이 실제 수준을 보여주는가</span></div>
+<div><b>GATE 03</b><span>기업행사 베타가 직원 영업에 실제로 쓰이는가</span></div>
+<div><b>GATE 04</b><span>웨딩 홈페이지를 별도 계약으로 진행할 시점·범위·예산 기준이 생겼는가</span></div>
 </div>
-<div class="insight"><b>기존 신뢰를 지키는 방식</b>이 제안은 낯선 업체가 신뢰를 얻기 위한 콜드 세일즈가 아닙니다. 기존 신뢰는 첫 대화를 열어주지만, 1억 원이 넘는 계약의 범위와 책임까지 대신해주지는 않습니다. 그래서 관계를 앞세우기보다 실제 검증물, 승인 기준, 분기별 결정 기록으로 그 신뢰를 보호합니다.</div>
-</div></section><section class="section" id="s5preview"><div class="inner">
-<div class="label"><span class="num">06</span><span class="tag">Output Preview</span></div>
-<h2>계약 후 무엇이 생기는지,<br/>화면과 사용 장면으로 먼저 보여드립니다.</h2>
-<p>아래는 최종 디자인이 아니라 결과물의 역할을 이해하기 위한 구조 예시입니다. 실제 사진·문장·범위는 대표 인터뷰와 프로젝트 원본 확인 후 교체합니다.</p>
-<div class="screen-grid">
-<div class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>peony · home</span></div><div class="screen dark-screen"><div class="screen-kicker">HOME · FEEL → PROOF</div><h3>기획부터 현장까지,<br/>복잡한 행사를 하나의 흐름으로.</h3><div class="mock-stage"></div><span class="mock-cta">프로젝트 보기</span><span class="mock-cta" style="background:#fff">행사 준비 상담</span></div></div>
-<div class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>peony · selected project</span></div><div class="screen"><div class="screen-kicker">SELECTED PROJECT</div><h3>정기총회 · 서울 · 2025</h3><div class="project-meta"><div><b>CONDITION</b><span>800명</span></div><div><b>ROLE</b><span>기획–운영</span></div><div><b>VENUE</b><span>호텔 볼룸</span></div></div><p>고객 요청, 피오니 담당 범위, 현장 변수와 대응이 사진 사이에 함께 들어갑니다.</p><div class="case-flow"><div>요청<br/><b>Before</b></div><div>기획<br/><b>Plan</b></div><div>대응<br/><b>Field</b></div><div>완성<br/><b>Result</b></div></div></div></div>
-<div class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>peony · event brief</span></div><div class="screen"><div class="screen-kicker">CONTACT · LESS BACK-AND-FORTH</div><h3>행사 준비 정보를<br/>문의 전에 한 번 정리합니다.</h3><div class="form-mini"><div>행사 목적</div><div>예정 날짜</div><div>장소·지역</div><div>예상 인원</div><div class="wide">필요한 범위 / 현재 준비 상태</div><button>상담 준비 내용 보내기</button></div></div></div>
-<div class="browser"><div class="browser-bar"><i></i><i></i><i></i><span>weplace · monthly report</span></div><div class="screen"><div class="screen-kicker">MONTHLY BUSINESS SIGNAL</div><h3>제작 목록보다<br/>영업에서 남은 변화를 봅니다.</h3><div class="dashboard-mini"><div><b>문의</b><span>채널·유효도</span></div><div><b>제안</b><span>견적·미팅 연결</span></div><div><b>시간</b><span>자료 준비 절감</span></div><div><b>자산</b><span>사례·FAQ 누적</span></div></div></div></div>
-</div>
-<div class="insight"><b>이 미리보기의 목적</b>‘영업 자산’이라는 추상어를 첫 화면, 프로젝트 주소, 문의 폼, 월간 보고서처럼 실제로 전달받고 사용하는 물건으로 바꾸는 것입니다.</div>
-</div></section>
-<section class="section" id="s6"><div class="inner">
-<div class="label"><span class="num">07</span><span class="tag">Monthly Business Dashboard</span></div>
-<h2>월간 보고서는 제작 목록보다,<br/>영업에 어떤 변화가 생겼는지를 먼저 보여드립니다.</h2>
-<div class="kpi-grid">
-<div class="kpi"><b>01 · INQUIRY</b><strong>채널별 유효 문의</strong><p>기업행사와 웨딩 B2B 문의를 나누고, 실제 상담 가능성이 있는 문의를 확인합니다.</p></div>
-<div class="kpi"><b>02 · PROPOSAL</b><strong>제안·견적 전환</strong><p>홈페이지 문의가 미팅, 제안서 또는 견적으로 이어졌는지 기록합니다.</p></div>
-<div class="kpi"><b>03 · CONTRACT</b><strong>수주와 예상 파이프라인</strong><p>피오니가 공유하는 범위에서 계약 건수, 예상 금액과 다음 가능성을 정리합니다.</p></div>
-<div class="kpi"><b>04 · VALUE</b><strong>평균 프로젝트 가치</strong><p>문의 수보다 어떤 고객과 프로젝트가 들어오는지 확인합니다.</p></div>
-<div class="kpi"><b>05 · SPEED</b><strong>제안 준비 시간</strong><p>자료를 찾고 회사와 프로젝트를 설명하는 시간이 얼마나 줄었는지 확인합니다.</p></div>
-<div class="kpi"><b>06 · ASSETS</b><strong>쌓인 영업 자료</strong><p>새 프로젝트 사례, FAQ, 영상, 사진과 영업 링크의 누적 수를 기록합니다.</p></div>
-<div class="kpi"><b>07 · USE</b><strong>실제 사용 반응</strong><p>어떤 페이지를 보고 문의했는지, 직원이 어떤 자료를 영업에 사용했는지 확인합니다.</p></div>
-<div class="kpi"><b>08 · NEXT</b><strong>다음 달 영업 과제</strong><p>고객 반응과 내부 요청을 보고 다음 달에 고칠 한두 가지를 결정합니다.</p></div>
-</div>
-<div class="insight"><b>보고의 전제</b>수주·매출 관련 지표는 피오니가 공유하는 범위에서 관리합니다. Weplace는 검색 순위나 계약 수를 보장하지 않으며, 실제 문의와 영업 과정에서 확인된 수치로 다음 작업을 조정합니다.</div>
-</div></section>
-<section class="section dark" id="s7"><div class="inner">
-<div class="label"><span class="num">08</span><span class="tag">Visual Proof</span></div>
-<h2>기업행사는 실제 현장으로 증명하고,<br/>웨딩 B2B는 채택될 경우 공간의 변화 가능성을 보여드립니다.</h2>
-<div class="roadmap"><div class="road"><div class="road__tag">LEVEL 01 · EVENT</div><strong>Video First</strong><p>실제 설치·리허설·완성 영상을 6–10초 Hero와 프로젝트 사례로 편집합니다.</p></div><div class="road"><div class="road__tag">LEVEL 02 · CONCEPT</div><strong>Concept Video</strong><p>빈 공간이 행사장으로 바뀌는 흐름을 보강합니다. 생성 장면은 실제 사례와 구분합니다.</p></div><div class="road"><div class="road__tag">LEVEL 03 · IF DECIDED</div><strong>Wedding 3D Prototype</strong><p>웨딩 B2B를 확대하기로 결정했을 때, 대표 공간 1개에서 제한된 디자인 방향을 상담용으로 보여줍니다.</p></div></div>
-<div class="visual-stack">
-<div class="visual-row"><div><span class="vnum">01</span><h3>Actual Footage</h3></div><div class="vbar"><i style="width:100%"></i></div><small>실제 무대·설치·리허설·완성 현장</small></div>
-<div class="visual-row"><div><span class="vnum">02</span><h3>Video First</h3></div><div class="vbar"><i style="width:85%"></i></div><small>첫 행사 홈페이지 공개</small></div>
-<div class="visual-row"><div><span class="vnum">03</span><h3>Concept Video</h3></div><div class="vbar"><i style="width:62%"></i></div><small>필요한 장면만 선택 보강</small></div>
-<div class="visual-row"><div><span class="vnum">04</span><h3>Wedding 3D</h3></div><div class="vbar"><i style="width:42%"></i></div><small>웨딩 B2B 상담용 별도 제작</small></div>
-</div>
-<div class="insight"><b>첫해의 3D 범위</b> 웨딩 B2B가 DECIDED가 된 뒤 대표 공간 1개와 제한된 디자인 방향의 Prototype을 포함합니다. 다중 웨딩홀, 자유 조합, 자동 견적, 로그인과 관리자 기능은 별도 제품 개발로 분리합니다.</div>
-</div></section>
-<section class="section paper" id="s8"><div class="inner">
-<div class="label"><span class="num">09</span><span class="tag">Phased Investment</span></div>
-<h2>연간 총액만 제시하지 않고,<br/>확정 범위·선택 범위·다음 분기 조건을 함께 공개합니다.</h2>
-<div class="range-grid">
-<div class="range-card"><b>PHASE 01 · EVENT</b><strong>4,200만–5,000만 원</strong><p>공통 사업 진단, 디자인·기술 기준, 기업·기관 행사 핵심 사이트와 초기 프로젝트 사례.</p></div>
-<div class="range-card featured"><b>PHASE 02 · WEDDING PATH / OPTIONAL DEPTH</b><strong>4,600만–5,800만 원</strong><p>웨딩 B2B 사업이 채택될 경우 전문 경로·서브사이트·별도 사이트 중 결정된 구조와 대표 공간 3D Prototype.</p></div>
-<div class="range-card"><b>PHASE 03 · OPERATE</b><strong>2,800만–3,600만 원</strong><p>사례·FAQ·검색·문의·유지보수, 월간 영업 지표 보고와 두 사이트 안정화.</p></div>
-</div>
-<div class="insight"><b>현재 예상 총 범위</b> 1억 1,600만–1억 4,400만 원, 부가세 별도입니다. 1억 3,200만 원은 두 고객 흐름과 웨딩 3D까지 포함한 중간 가설이며, 웨딩이 아카이브 또는 단일 사이트 내 경로로 축소되면 총액도 함께 조정합니다.</div>
-<h3 style="margin-top:42px">권장 지급 구조 · 계약 착수금 + 분기 시작 전 선납</h3>
-<div class="payment-grid"><div class="payment-step"><b>CONTRACT</b><strong>3,000만 원</strong><p>자료 점검, 대표 인터뷰, 첫 사례·Hero 검증과 1분기 착수.</p></div><div class="payment-step"><b>M04</b><strong>3,400만 원</strong><p>기업행사 베타 공개와 2분기 사례·문의·검색 작업.</p></div><div class="payment-step"><b>M07</b><strong>3,400만 원</strong><p>M07 사업 결정 후 웨딩 경로 또는 사례·검색 확장 착수.</p></div><div class="payment-step"><b>M10</b><strong>3,400만 원</strong><p>채택된 경로 공개, 두 고객 흐름 연결과 연간 안정화.</p></div></div>
-<div class="include" style="margin-top:24px"><div><h3>기본 범위</h3><ul><li>기업·기관 행사 핵심 사이트</li><li>대표 프로젝트 사례 편집</li><li>Video First Hero 또는 검증된 대체안</li><li>검색·FAQ·Event Brief 기본 구조</li><li>웨딩 B2B 채택 시 결정된 경로와 3D Prototype</li><li>월간 영업 지표와 결과물 보고</li></ul></div><div><h3>별도 비용</h3><ul><li>신규 사진·영상 촬영과 광고비</li><li>외부 고급 영상·3D 모델링</li><li>다중 공간·자유 조합·자동 견적</li><li>로그인·관리자·CRM·대시보드</li><li>현장 상주·긴급 제작·입찰 대행</li><li>유료 도구·서버·외부 솔루션</li></ul></div></div>
-<div class="insight"><b>분기 선납의 기준</b> 각 분기 시작 전에 직전 분기 결과물, 자료 제공 상태, 승인 지연, 다음 분기 범위와 외부 비용을 확인합니다. 지급일만 나누는 구조가 아니라, 다음 단계로 넘어갈 근거를 함께 남깁니다.</div>
-</div></section>
-<section class="section" id="s9"><div class="inner">
-<div class="label"><span class="num">A</span><span class="tag">Appendix · Internal Survey</span></div>
-<h2>직원들과 함께 범위를 확인할 때 사용하는 부록입니다.</h2>
-<p>본 제안 설명에서는 필요한 질문만 확인하고, 상세 설문은 김광호 대표님과 관련 직원분들이 각자 작성합니다. 두 사업의 고객, 사례, 자료 위치와 담당 범위가 어디에서 다르게 인식되는지 찾기 위한 문서입니다.</p>
-<details class="appendix"><summary>직원용 범위 확인 설문 열기</summary><div class="appendix__body"><div style="height:24px"></div><div class="builder"><div class="builder__head"><span>TGK × MASHCORE SETUP + PEONY CUSTOM QUESTIONS</span><h3>김광호 대표님과 직원분들이 함께 확인하는 12개월 범위 설문</h3></div><div class="form">
-<div class="field"><label for="respondentRole">작성자 역할</label><select id="respondentRole"><option>김광호 대표님</option><option>무대설치·행사 실무자</option><option>웨딩 사업 실무자</option><option>경영·관리 담당자</option><option>자료·콘텐츠 담당자</option></select></div>
-<div class="field"><label for="respondentName">작성자 이름</label><input id="respondentName" placeholder="이름" type="text"/></div>
-<div class="field"><label for="stageTarget">Event Planning 홈페이지의 최우선 고객</label><select id="stageTarget"><option>기업 마케팅·홍보팀</option><option>총무·경영지원팀</option><option>공공기관·협회 담당자</option><option>광고대행사·행사기획사</option><option>복수 고객군</option></select></div>
-<div class="field"><label for="weddingTarget">Wedding B2B Consulting의 최우선 고객</label><select id="weddingTarget"><option>예식장·호텔 웨딩홀</option><option>웨딩플래너·웨딩업체</option><option>공간 운영사·연회장</option><option>플라워·무대 협력사</option><option>복수 고객군</option></select></div>
-<div class="field"><label for="siteRelationship">두 사업의 브랜드 관계</label><select id="siteRelationship"><option>PEONY 아래 별도 사이트 2개</option><option>공통 기업 홈페이지 + 전문 서브사이트</option><option>서로 다른 브랜드로 운영</option><option>인터뷰 후 결정</option></select></div>
-<div class="field"><label for="approvalStructure">내부 승인 구조</label><select id="approvalStructure"><option>김광호 대표님 최종 승인</option><option>사업별 담당자 검토 후 대표님 승인</option><option>정기 회의에서 공동 승인</option></select></div>
-<div class="field"><label for="stageScope">무대설치 사이트 범위</label><select id="stageScope"><option>핵심 B2B 홈페이지</option><option selected="">프로젝트 아카이브·문의·검색 포함</option><option>다국어·고급 기능까지 검토</option></select></div>
-<div class="field"><label for="weddingScope">웨딩 사이트 범위</label><select id="weddingScope"><option>기본 소개·상담 홈페이지</option><option selected="">공간 정보 설문·3D Prototype 포함</option><option>자동 견적·관리 기능까지 검토</option></select></div>
-<div class="field"><label for="stageProjects">무대설치 초기 프로젝트</label><select id="stageProjects"><option>4건</option><option selected="">6~8건</option><option>9~12건</option></select></div>
-<div class="field"><label for="weddingProjects">웨딩 초기 사례</label><select id="weddingProjects"><option>2~3건</option><option selected="">4~6건</option><option>7건 이상</option></select></div>
-<div class="field"><label for="assetState">사진·영상·도면 자료 상태</label><select id="assetState"><option>원본과 정보가 충분함</option><option selected="">자료는 있으나 정리가 필요함</option><option>수집·복원부터 필요함</option><option>신규 촬영이 필요함</option></select></div>
-<div class="field"><label for="threeD">3D 범위</label><select id="threeD"><option>3D 제외</option><option selected="">대표 공간 1개의 제한형 Prototype</option><option>다중 공간과 선택 기능 검토</option></select></div>
-<div class="field"><label for="meeting">미팅 빈도</label><select id="meeting"><option>월 1회</option><option selected="">월 2회</option><option>주 1회</option></select></div>
-<div class="field"><label for="monthlyCases">월 사례 편집</label><select id="monthlyCases"><option>월 1건</option><option selected="">월 1~2건</option><option>월 2~3건</option></select></div>
-<div class="field"><label for="fieldSupport">현장·촬영 참여</label><select id="fieldSupport"><option selected="">기본 계약에서 제외</option><option>주요 행사만 선택 참여</option><option>정기 현장 참여 포함</option></select></div>
-<div class="field"><label for="maintenance">운영·유지보수</label><select id="maintenance"><option>오류 수정 중심</option><option selected="">문구·사진·사례·FAQ 운영 포함</option><option>정기 신규 랜딩페이지 포함</option></select></div>
-<div class="field"><label for="explainHours">월 반복 설명 시간</label><input id="explainHours" min="0" type="number" value="6"/></div><div class="field"><label for="searchHours">월 자료 검색·정리 시간</label><input id="searchHours" min="0" type="number" value="6"/></div><div class="field"><label for="editHours">월 영업 자료 수정 시간</label><input id="editHours" min="0" type="number" value="4"/></div><div class="field"><label for="updateHours">월 홈페이지·사례 요청 시간</label><input id="updateHours" min="0" type="number" value="4"/></div>
-<div class="field full"><label for="stageOutcome">Event Planning 홈페이지에서 반드시 발생해야 할 행동</label><textarea id="stageOutcome" placeholder="예: 유사 프로젝트 확인 → 행사 일정·장소·인원 입력 → 상담 요청"></textarea></div>
-<div class="field full"><label for="weddingOutcome">Wedding B2B Consulting 홈페이지에서 반드시 발생해야 할 행동</label><textarea id="weddingOutcome" placeholder="예: 웨딩홀 사진·도면 업로드 → 원하는 무드 선택 → 디자인 컨설팅 신청"></textarea></div>
-<div class="field full"><label for="internalAssets">직원들이 알고 있는 자료 위치와 담당자</label><textarea id="internalAssets" placeholder="예: 2024~2025 행사 사진은 OOO, 웨딩 도면은 OOO, 공개 승인 확인은 OOO 담당"></textarea></div>
-<div class="field full"><label for="overseasInterest">향후 해외 마케팅에서 열어두고 싶은 가능성</label><textarea id="overseasInterest" placeholder="예: 영문 프로젝트 페이지, 해외 웨딩업체·호텔 파트너, 국제행사 문의, 해외 디자인 레퍼런스 조사"></textarea></div>
-<div class="field full"><label for="priority">가장 중요하게 보는 결과</label><textarea id="priority" placeholder="예: 기업 담당자의 문의와 웨딩업체의 디자인 상담이 각각 발생하는 구조"></textarea></div><div class="field full"><label for="constraints">일정·예산·협업 조건</label><textarea id="constraints" placeholder="예: 원본 자료는 월 1회 전달 가능. 기업행사 베타 공개 후 웨딩 B2B 구조와 3D 범위를 결정."></textarea></div>
-</div><div class="builder__actions"><button class="btn gold" onclick="buildPrompt()">정밀 프롬프트 생성</button><button class="btn primary" onclick="copyPrompt()">프롬프트 복사</button><a class="btn ghost" href="https://chatgpt.com/" rel="noopener" target="_blank">ChatGPT 열기</a><button class="btn ghost" onclick="resetBuilder()">설문 초기화</button></div><div class="time-output" id="timeOutput"></div><div class="builder__note">현재 응답은 서버로 전송되지 않습니다. 실제 배포 단계에서 GitHub → Netlify → Apps Script 또는 Supabase → Google Sheets/DB 저장 구조를 연결합니다. 절감 시간은 대표님이 입력한 현재 업무시간의 단순 합계이며 확정 성과가 아닙니다.</div></div><div class="prompt"><div class="prompt__top"><b>생성되는 정밀 프롬프트</b><span id="promptStatus" style="font-size:12px;color:#80693E">설문 후 생성 버튼을 눌러주세요.</span></div><pre id="generatedPrompt">아직 프롬프트가 생성되지 않았습니다.</pre></div></div></details>
-</div></section>
-<section class="section dark" id="s10"><div class="inner">
-<div class="label"><span class="num">B</span><span class="tag">Appendix · LLM Check</span></div>
-<h2>LLM은 제안의 중심이 아니라,<br/>대표님이 가격과 빠진 범위를 다시 확인하는 보조 도구입니다.</h2>
-<details class="appendix darkbox"><summary>ChatGPT 비교 확인 방식 보기</summary><div class="appendix__body">
-<div class="flow"><div class="node"><span>01</span><b>Weplace 제안</b><small>범위·가격·지급 구조 공개</small></div><div class="arrow">→</div><div class="node"><span>02</span><b>대표님·직원 입력</b><small>자료·기능·담당 범위 확인</small></div><div class="arrow">→</div><div class="node"><span>03</span><b>LLM 비교</b><small>시장 가격대·빠진 업무 확인</small></div><div class="arrow">→</div><div class="node"><span>04</span><b>작업범위서</b><small>최종 책임·일정·가격 확정</small></div></div>
-<div class="chat" style="margin-top:30px"><div class="chat__head"><div class="chat__brand"><span class="chat__mark">GPT</span>ChatGPT</div><div class="chat__model">생성 프롬프트 사용 예시</div></div><div class="chat__body"><div class="chat__row"><div class="chat__avatar">YOU</div><div class="chat__msg user">기업행사 핵심 사이트와 웨딩 B2B 고객 경로, 12개월 운영 범위를 같은 조건으로 검토해 주세요.</div></div><div class="chat__row"><div class="chat__avatar">AI</div><div class="chat__msg">제작비, 장기 운영비, 3D 별도 범위와 가격을 바꾸는 조건을 나누어 검토하겠습니다.<div class="chat__result"><div><b>범위</b><span>반드시 필요한 업무와 선택 업무</span></div><div><b>가격</b><span>보수적·중간·확장 구간</span></div><div><b>조정</b><span>예산을 줄일 때 미룰 항목</span></div></div><div class="chat__notice">LLM 답변은 참고 자료입니다. 최종 계약은 실제 자료, 결과물, 일정, 수정 횟수와 책임을 작업범위서로 확정한 뒤 체결합니다.</div></div></div></div></div>
 </div></details>
-<details class="appendix darkbox"><summary>향후 해외 활용 메모 보기</summary><div class="appendix__body"><p style="margin-top:24px;color:rgba(255,255,255,.72)">첫 12개월은 국내 기업·기관 행사와 웨딩 B2B 수주에 집중합니다. 결정된 사이트 구조와 프로젝트 자료가 정리된 뒤 영문 핵심 페이지, 해외 파트너용 소개 자료 또는 영미권 행사·웨딩 시장 조사처럼 작은 범위부터 검토합니다. 이번 계약의 핵심 산출물이나 성과 약속에는 포함하지 않습니다.</p></div></details>
-</div></section>
-<section class="section paper" id="s11"><div class="inner">
+<details class="appendix compact-details"><summary>기존 관계를 계약 구조로 보호하는 기준 보기</summary><div class="appendix__body"><div class="insight" style="margin-top:24px"><b>기존 신뢰를 지키는 방식</b>기존 관계는 첫 대화를 열어줍니다. 장기 계약은 그 신뢰를 결과물, 승인 기준과 분기별 판단 기록으로 분명하게 남겨 보호합니다.</div></div></details>
+</div></section><section class="section" id="s6"><div class="inner">
+<div class="label"><span class="num">06</span><span class="tag">Monthly Business Dashboard</span></div>
+<h2>월간 보고서는 네 가지 질문에 먼저 답합니다.</h2>
+<div class="kpi-grid core-kpi">
+<div class="kpi"><b>01 · INQUIRY</b><strong>누가 문의했는가</strong><p>기업·기관 행사 문의가 실제 상담 가능한 조건을 갖췄는지 봅니다.</p></div>
+<div class="kpi"><b>02 · PROPOSAL</b><strong>어디까지 이어졌는가</strong><p>문의가 미팅, 제안서 또는 견적으로 이어졌는지 기록합니다.</p></div>
+<div class="kpi"><b>03 · CONTRACT</b><strong>무엇이 수주 가능성이 있는가</strong><p>공유 가능한 범위에서 계약과 예상 파이프라인을 정리합니다.</p></div>
+<div class="kpi"><b>04 · NEXT</b><strong>다음 달 무엇을 고칠 것인가</strong><p>고객 반응과 내부 요청을 보고 우선 과제 한두 가지를 정합니다.</p></div>
+</div>
+<details class="appendix compact-details"><summary>운영 품질을 확인하는 보조 지표 4개 보기</summary><div class="appendix__body"><div class="kpi-grid" style="margin-top:24px">
+<div class="kpi"><b>VALUE</b><strong>들어오는 프로젝트의 가치</strong><p>문의 수보다 어떤 고객과 규모의 프로젝트가 들어오는지 봅니다.</p></div>
+<div class="kpi"><b>SPEED</b><strong>제안 준비 시간</strong><p>자료 검색과 반복 설명 시간이 얼마나 줄었는지 확인합니다.</p></div>
+<div class="kpi"><b>ASSETS</b><strong>쌓인 영업 자료</strong><p>사례, FAQ, 영상, 사진과 영업 링크의 누적을 기록합니다.</p></div>
+<div class="kpi"><b>USE</b><strong>직원의 실제 사용</strong><p>어떤 페이지와 자료가 상담·제안 과정에서 사용됐는지 봅니다.</p></div>
+</div></div></details>
+<div class="insight"><b>보고의 기준</b>매월 확인된 검색·문의·제안 데이터와 직원의 실제 사용을 바탕으로 다음 달의 사례, 문구와 문의 흐름을 조정합니다. 수주·매출 관련 수치는 피오니가 공유하는 범위에서 기록합니다.</div>
+</div></section><section class="section dark" id="s7"><div class="inner">
+<div class="label"><span class="num">07</span><span class="tag">Collaboration &amp; Responsibility</span></div>
+<h2>피오니는 핵심 판단에 집중하고,<br/>Weplace는 정리·제작·운영을 맡습니다.</h2>
+<p class="section-lead-light">아래 시간은 현재 자료 상태를 기준으로 한 예상 범위입니다. 실제 참여시간과 승인 담당자는 대표 인터뷰 후 작업범위서에서 확정합니다.</p>
+<div class="partner-grid">
+<div class="partner-card"><b>PEONY · DECISION &amp; SOURCE</b><h3>피오니가 맡는 일</h3><ul><li>핵심 사업과 먼저 보여줄 프로젝트 결정</li><li>사진·영상·도면의 위치와 담당자 연결</li><li>고객사명·로고·얼굴의 공개 범위 승인</li><li>주요 화면·문장·사례의 통합 검토</li><li>월간 결과 확인과 다음 우선순위 결정</li></ul><div class="time-chip">대표: 초기 총 3–5시간 예상 · 공개 후 월 1시간 전후</div><div class="time-chip">자료 담당자: 초기 월 2–4시간 · 이후 월 1–2시간 예상</div></div>
+<div class="partner-card"><b>WEPLACE · STRUCTURE &amp; EXECUTION</b><h3>Weplace가 맡는 일</h3><ul><li>대표 인터뷰와 사업·고객 질문 구조화</li><li>프로젝트 자료 선별·사례 편집·카피라이팅</li><li>디자인·개발·배포·모바일·검색 기본 설정</li><li>Event Brief와 문의 데이터 흐름 설계</li><li>월간 사용 관찰·수정·사례·FAQ 축적</li><li>운영 기준과 계약 종료 시 인수인계 준비</li></ul></div>
+</div>
+<div class="approval-rhythm"><div><b>월간 기본 리듬</b><span>자료 전달 → Weplace 작업 → 월 1회 통합 검토 → 다음 달 우선순위 결정</span></div><div><b>승인 원칙</b><span>여러 건의 단편 요청보다 합의된 담당자를 통한 통합 승인 흐름을 기본으로 합니다.</span></div></div>
+</div></section><section class="section paper" id="s8"><div class="inner">
+<div class="label"><span class="num">08</span><span class="tag">Investment &amp; Decision Gates</span></div>
+<h2>기업행사 영업 기반 구축·운영<br/>12개월 기본 계약</h2>
+<div class="investment-summary"><div><small>12-MONTH BASE PROGRAM</small><strong>6,600만 원</strong><span>부가세 별도</span></div><p>사업 정리, 사례 편집, 기업행사 홈페이지 구축, 문의 구조, 검색·분석 기본, 공개 후 운영과 개선, 웨딩 후속 구축 기획서를 포함한 기본 범위입니다.</p></div>
+<div class="investment-flow">
+<div class="investment-step"><b>Q1 · FOUNDATION</b><strong>1,650만 원</strong><h3>기준과 첫 검증물</h3><p>대표 인터뷰 · 자료 점검 · 첫 사례 · Hero Prototype · 사이트 구조</p><span>판단: 피오니의 실제 일이 제대로 보이는가?</span></div><div class="investment-arrow">→</div>
+<div class="investment-step"><b>Q2 · BUILD</b><strong>1,650만 원</strong><h3>기업행사 사이트 공개</h3><p>핵심 화면 · 초기 사례 · Event Brief · 모바일·검색·분석 기본</p><span>판단: 직원이 실제 상담과 제안에 사용할 수 있는가?</span></div><div class="investment-arrow">→</div>
+<div class="investment-step"><b>Q3 · USE</b><strong>1,650만 원</strong><h3>사용 보정과 다음 구조</h3><p>문의·모바일 보정 · 사례 확장 · 웨딩 후속 구축 기획서</p><span>판단: 실제 사용에서 무엇을 보완하고 다음에 무엇을 열 것인가?</span></div><div class="investment-arrow">→</div>
+<div class="investment-step"><b>Q4 · OPERATE</b><strong>1,650만 원</strong><h3>운영·인수인계 기준</h3><p>FAQ · 등록·승인 기준 · 연간 보고 · 운영 가이드</p><span>판단: 다음 해에 무엇을 유지·확장할 것인가?</span></div>
+</div>
+<div class="decision-callout"><b>분기별 판단권</b><span class="decision-explain">각 분기는 다음 분기를 자동으로 여는 단계가 아닙니다. 직전 결과와 자료·승인 상태를 확인하고, 다음 분기의 세부 우선순위를 유지·조정합니다. 계약 중단과 결과물 귀속 조건은 최종 계약서에서 확정합니다.</span></div>
+<details class="appendix compact-details print-open"><summary>기본 범위와 별도 비용 보기★</summary><div class="appendix__body"><div class="include" style="margin-top:24px"><div><h3>기본 범위</h3><ul><li>사업·고객·프로젝트 기준 정리</li><li>기업행사 핵심 홈페이지 구축·공개</li><li>대표 사례 6–8건 목표와 FAQ 12–20개 목표</li><li>Video First Hero 또는 합의된 대체안</li><li>Event Brief·검색·분석·문의 데이터 기본</li><li>월간 보정·보고와 운영·인수인계 자료</li><li>웨딩 후속 구축 기획서 1부</li></ul></div><div><h3>별도 범위</h3><ul><li><strong>웨딩 홈페이지 실제 디자인·개발·배포</strong></li><li>신규 사진·영상 촬영과 광고비</li><li>고급 영상·3D 모델링·다중 공간 기능</li><li>로그인·관리자·CRM·대시보드</li><li>다국어 전체 구축과 신규 페이지 유형</li><li>현장 상주·긴급 제작·입찰 대행</li><li>유료 도구·서버·외부 솔루션</li></ul></div></div></div></details>
+<details class="appendix compact-details"><summary>피오니 실제 수치로 투자 판단해 보기</summary><div class="appendix__body"><p style="margin-top:24px">이 계산은 홈페이지가 수주를 직접 만들었다고 단정하기 위한 것이 아니라, 피오니가 어느 정도의 추가 수주와 시간 절감을 투자 판단 기준으로 보는지 확인하기 위한 참고 도구입니다.</p>
+<div class="roi"><div class="roi-panel"><h3>투자 판단 계산</h3><p style="color:var(--muted);font-size:13px">매출이 아니라 프로젝트별 변동비를 제외한 평균 기여이익을 입력하는 편이 정확합니다.</p><div class="roi-fields">
+<div class="roi-field"><label>총 투자액</label><input id="roiInvestment" min="0" step="1000000" type="number" value="66000000"/></div>
+<div class="roi-field"><label>기업행사 1건 평균 기여이익</label><input id="eventMargin" min="0" placeholder="직접 입력" step="1000000" type="number"/></div>
+<div class="roi-field"><label>보수적으로 보는 연간 추가 수주 건수</label><input id="eventDeals" min="0" placeholder="직접 입력" step="1" type="number"/></div>
+<div class="roi-field"><label>월 절약 예상 업무시간</label><input id="savedHoursRoi" min="0" placeholder="직접 입력" step="1" type="number"/></div>
+<div class="roi-field"><label>대표·핵심인력 시간당 내부가치</label><input id="hourValue" min="0" placeholder="직접 입력" step="10000" type="number"/></div>
+</div><button class="btn gold" onclick="calculateROI()" style="margin-top:22px" type="button">판단 기준 계산</button></div>
+<div class="roi-result"><small>ESTIMATED ANNUAL VALUE</small><strong aria-live="polite" id="roiTotal">입력 대기</strong><p id="roiSummary">피오니의 실제 숫자를 입력하면 투자액과 비교할 수 있습니다.</p><div class="roi-breakdown" id="roiBreakdown">추가 수주 기여이익과 절약 시간 가치를 함께 확인합니다.</div></div></div>
+</div></details>
+</div></section><section class="section" id="s9"><div class="inner">
+<div class="label"><span class="num">09</span><span class="tag">Operation, Maintenance &amp; Handover</span></div>
+<h2>공개 이후 수정 범위와<br/>계약 종료 후 인수인계를 미리 정합니다.</h2>
+<div class="operation-grid">
+<div class="operation-card"><b>INCLUDED OPERATION</b><h3>기본 운영 범위</h3><ul><li>기존 화면 내 문구·사진 교체</li><li>월 1회 통합 수정 배치</li><li>자료 확보 시 사례 1–2건 편집 범위</li><li>FAQ 추가·보정과 서비스–사례 연결</li><li>문의폼·CTA·모바일 기본 흐름 개선</li><li>오류 수정과 분석·문의 작동 점검</li></ul></div>
+<div class="operation-card"><b>SEPARATE SCOPE</b><h3>별도 협의가 필요한 변경</h3><ul><li>새로운 페이지 유형과 전면 디자인 개편</li><li>신규 기능·관리자·CRM·대시보드</li><li>신규 촬영·고급 영상·3D</li><li>다국어 전체 구축과 광고 운영</li><li>대규모 자료 복원·긴급 제작·현장 상주</li></ul></div>
+<div class="operation-card"><b>HANDOVER</b><h3>계약 종료 시 전달</h3><ul><li>최종 소스와 배포본 백업</li><li>도메인·분석·문의 계정 접근권 정리</li><li>사례 등록·승인·운영 가이드 1부</li><li>인수인계 미팅 1회</li><li>유료 라이선스·외부 도구의 소유·비용 구분</li><li>종료 후 유지보수 선택안</li></ul></div>
+</div>
+<div class="insight"><b>최종 계약서에서 확정할 항목</b>수정 횟수와 응답 기간, 자료·승인 지연에 따른 일정 이동, 중도 종료, 결과물과 계정의 귀속, 외부 비용과 라이선스 조건은 최종 작업범위서와 계약서에 명시합니다.</div>
+</div></section><section class="section paper" id="s11"><div class="inner">
 <div class="label"><span class="num">10</span><span class="tag">Next Decision</span></div>
 <h2>다음 단계에서는 좋은 문장을 더 만드는 대신,<br/>사업 숫자와 실제 자료를 확인합니다.</h2>
-<div class="decision-grid"><div class="decision-card"><b>01 · PROFIT</b><h3>수주 이익</h3><p>기업행사와 웨딩 B2B 계약 1건에서 실제로 남는 금액을 확인합니다.</p></div><div class="decision-card"><b>02 · BASELINE</b><h3>현재 문의·영업시간</h3><p>월 문의 수, 제안서 준비 시간과 대표님의 반복 업무시간을 기록합니다.</p></div><div class="decision-card"><b>03 · PROOF</b><h3>대표 프로젝트</h3><p>기업행사에서 먼저 보여줄 사례와, 웨딩 B2B 채택 시 활용할 자료의 공개 가능 범위를 정합니다.</p></div><div class="decision-card"><b>04 · SCOPE</b><h3>최종 작업범위</h3><p>3D 깊이, 팀 투입, 월별 결과물과 분기 선납 조건을 문서로 확정합니다.</p></div></div>
-<p class="quote" style="margin-top:52px">1년 뒤의 변화는 홈페이지 개수로 끝나지 않습니다.<br/><em>신규 고객이 피오니를 찾고, 직원이 같은 자료로 영업하며, 대표님이 다음 사업을 볼 시간을 확보하는 것</em>이 목표입니다.</p>
-</div></section><section class="closing"><div class="closing__inner"><div class="closing__accent"></div><blockquote>먼저 사업 숫자를 확인하고,<br/><em>매월 영업에 남는 결과로 증명하겠습니다.</em></blockquote><p>대표 인터뷰 → 현재 문의·수주·업무시간 기준선 → 첫 사례·Hero Prototype → 12개월 작업범위서 → 기업·기관 행사 베타 → 실제 사용 점검 → 웨딩 B2B 구조 결정 → 사례·FAQ·문의·운영 기준 정착</p><div class="closing__brand">Mashcore × Weplace</div></div></section>
-<script>
+<div class="decision-grid">
+<div class="decision-card"><b>01 · PROFIT</b><h3>기업행사 수주 이익</h3><p>계약 1건에서 실제로 남는 평균 기여이익과 투자 판단 기준을 확인합니다.</p></div>
+<div class="decision-card"><b>02 · PROOF</b><h3>대표 프로젝트</h3><p>먼저 보여줄 사례 6–8건과 고객사명·로고·사진 공개 가능 범위를 정합니다.</p></div>
+<div class="decision-card"><b>03 · OWNER</b><h3>자료·승인 담당자</h3><p>사진·영상·도면의 위치와 통합 승인 담당자를 지정합니다.</p></div>
+<div class="decision-card"><b>04 · SCOPE</b><h3>최종 작업범위서</h3><p>산출물, 수정·유지보수, 일정 지연, 소유권과 분기 지급 조건을 확정합니다.</p></div>
+</div>
+<p class="quote" style="margin-top:52px">1년 뒤의 변화는 홈페이지 공개로 끝나지 않습니다.<br/><em>신규 고객이 피오니를 찾고, 직원이 같은 자료로 영업하며, 새 프로젝트가 다음 계약의 근거로 남는 것</em>이 목표입니다.</p>
+<div class="bridge-note"><b>실무 부록은 별도 파일로 분리합니다.</b><p>직원용 자료 확인 설문과 LLM 비교 확인은 대표용 메인 제안서에서 제외하고, 필요할 때 사용하는 실무 부록으로 제공합니다.</p></div>
+</div></section><section class="closing"><div class="closing__inner"><div class="closing__accent"></div><blockquote>대표님의 판단을 대신하지 않습니다.<br/><em>판단 전에 반복되던 설명과 자료 준비를 먼저 맡습니다.</em></blockquote><p class="closing__promise">대표 인터뷰 → 기준선과 대표 사례 → 첫 사례·Hero Prototype → 기업행사 사이트 공개 → 실제 사용 개선 → 웨딩 후속 구축 기획서 → 운영·인수인계 기준</p><div class="closing__brand">Mashcore × Weplace</div></div></section><script>
 (function(){const bar=document.getElementById('progressBar');function update(){const d=document.documentElement,max=d.scrollHeight-d.clientHeight;bar.style.width=(max>0?Math.min(100,Math.max(0,d.scrollTop/max*100)):0)+'%'}addEventListener('scroll',update,{passive:true});update()})();
 const val=id=>(document.getElementById(id)?.value||'').trim();
 const num=id=>Math.max(0,Number(document.getElementById(id)?.value||0));
 function buildPrompt(){
  const hours=num('explainHours')+num('searchHours')+num('editHours')+num('updateHours');
  const v={respondentRole:val('respondentRole'),respondentName:val('respondentName'),stageTarget:val('stageTarget'),weddingTarget:val('weddingTarget'),siteRelationship:val('siteRelationship'),approvalStructure:val('approvalStructure'),stageOutcome:val('stageOutcome'),weddingOutcome:val('weddingOutcome'),internalAssets:val('internalAssets'),overseasInterest:val('overseasInterest'),stageScope:val('stageScope'),weddingScope:val('weddingScope'),stageProjects:val('stageProjects'),weddingProjects:val('weddingProjects'),assetState:val('assetState'),threeD:val('threeD'),meeting:val('meeting'),monthlyCases:val('monthlyCases'),fieldSupport:val('fieldSupport'),maintenance:val('maintenance'),priority:val('priority')||'대표 인터뷰에서 추가 확인',constraints:val('constraints')||'대표 인터뷰에서 추가 확인',hours};
- const prompt=`당신은 한국의 B2B 브랜드, 웹 구축, 3D 프로토타입, 검색 구조와 장기 External Marketing TF의 범위와 가격을 검토하는 시니어 전략가입니다.\n\n[검토 목적]\nPEONY가 기업·기관 행사 핵심 사이트를 먼저 구축하고, 웨딩 B2B는 사업 우선순위와 자료 상태를 검증한 뒤 단일 사이트 내 전문 경로·서브사이트·별도 사이트 중 하나를 결정하며, 프로젝트 사례·검색·문의·영상·3D Prototype·월간 운영과 보고를 외부팀에 맡기는 제안의 적정 범위와 시장 투자 구간을 검토해주세요.\n\n[Weplace가 먼저 공개한 현재 가설]\n- 프로젝트 기간: 12개월\n- 단계별 현재 가설: 공통 기반·Event Planning 4,200만~5,000만 원 / Wedding B2B·3D 4,600만~5,800만 원 / 연간 운영·월간 보고 2,800만~3,600만 원
-- 현재 권장 지급 예시: 계약·착수 3,000만 원, M04·M07·M10 각 3,400만 원 선납
-- 최종 총액은 단계별 범위 확정 후 결정\n- 금액은 대표 인터뷰, 자료 점검와 최종 작업범위서 후 확정\n- 신규 촬영, 광고비, 외부 고급 영상·3D 제작, 자동 견적, 관리자 시스템, 대규모 CRM은 별도\n\n[김광호 대표님 맞춤 응답]\n- 무대설치 사이트 범위: ${v.stageScope}\n- 웨딩 사이트 범위: ${v.weddingScope}\n- 무대설치 초기 프로젝트: ${v.stageProjects}\n- 웨딩 초기 사례: ${v.weddingProjects}\n- 자료 상태: ${v.assetState}\n- 3D 범위: ${v.threeD}\n- 미팅 빈도: ${v.meeting}\n- 월 사례 편집: ${v.monthlyCases}\n- 현장·촬영 참여: ${v.fieldSupport}\n- 운영·유지보수: ${v.maintenance}\n- 가장 중요하게 보는 결과: ${v.priority}\n- 일정·예산·협업 조건: ${v.constraints}\n- 현재 반복 업무시간 단순 합계: 월 ${v.hours}시간\n\n[요청]\n1. 이 프로젝트를 일반 홈페이지 제작, 디지털 제품 개발, 외부 마케팅팀 운영 중 어디에 가깝게 분류할지\n2. 반드시 포함해야 하는 범위와 별도 선택 범위\n3. 12개월 총 투자금액의 보수적·중간·확장 구간\n4. 각 단계별 가격 범위와 계약·착수금 + 분기 선납 구조가 적정한지\n5. 두 사이트의 적정 순차 일정\n6. 대표 공간 1개의 3D Prototype 범위와 고급 3D의 경계\n7. 가격을 크게 바꾸는 변수 7가지\n8. 예산을 줄일 경우 다음 단계로 미룰 항목\n9. 발주사와 외부팀의 역할·자료·승인 경계\n10. 월간 보고서에 반드시 들어갈 항목\n11. 계약서에 명시해야 할 수정·지연·외부비용·해지·소유권 조건\n12. 이 제안이 투명하고 합리적으로 보이기 위해 보완할 점\n\n금액은 부가세 포함 여부를 구분해주세요. 공개된 비교 근거가 있다면 출처를 표시하고, 비교가 어려운 항목은 추정이라고 밝혀주세요.`;
+ const prompt=`당신은 한국의 B2B 브랜드, 웹 구축, 3D 프로토타입, 검색 구조와 장기 External Marketing TF의 범위와 가격을 검토하는 시니어 전략가입니다.\n\n[검토 목적]\nPEONY가 기업·기관 행사 홈페이지 1개를 12개월 동안 구축·공개·운영하고, 웨딩 B2B는 웹사이트 제작 없이 향후 별도 구축을 위한 고객 흐름·사이트맵·콘텐츠 기준·핵심 화면 와이어프레임을 기획서 1부로 정리하는 제안의 적정 범위와 시장 가격을 검토해주세요.\n\n[Weplace가 먼저 공개한 현재 가설]\n- 프로젝트 기간: 12개월\n- 기본 계약: 6,600만 원, 부가세 별도\n- 지급 예시: Q1~Q4 각 1,650만 원\n- 실제 구축·공개: 기업·기관 행사 핵심 홈페이지 1개, 초기 사례, 문의·검색·모바일 기본, 월간 운영\n- 문서 납품: 웨딩 B2B 후속 구축 기획서 1부(고객 흐름, 사이트맵, 콘텐츠 목록, 상담 흐름, 핵심 화면 와이어프레임)\n- 미포함·별도 계약: 웨딩 독립 홈페이지 디자인·개발·배포, 3D, 자동 견적, 관리자·CRM, 신규 촬영·광고·외부 제작\n\n[김광호 대표님 맞춤 응답]\n- 무대설치 사이트 범위: ${v.stageScope}\n- 웨딩 후속 구축 기획 범위: ${v.weddingScope}\n- 무대설치 초기 프로젝트: ${v.stageProjects}\n- 웨딩 기획서 참고 사례: ${v.weddingProjects}\n- 자료 상태: ${v.assetState}\n- 향후 3D 검토 수준: ${v.threeD}\n- 미팅 빈도: ${v.meeting}\n- 월 사례 편집: ${v.monthlyCases}\n- 현장·촬영 참여: ${v.fieldSupport}\n- 운영·유지보수: ${v.maintenance}\n- 가장 중요하게 보는 결과: ${v.priority}\n- 일정·예산·협업 조건: ${v.constraints}\n- 현재 반복 업무시간 단순 합계: 월 ${v.hours}시간\n\n[요청]\n1. 이 프로젝트를 일반 홈페이지 제작, 디지털 제품 개발, 외부 마케팅팀 운영 중 어디에 가깝게 분류할지\n2. 반드시 포함해야 하는 범위와 별도 선택 범위\n3. 6,600만 원 기본 계약과 분기별 1,650만 원 지급 구조가 적정한지\n4. Q1~Q4 결과물과 기업행사 홈페이지 1개 실제 구축·웨딩 후속 구축 기획서 1부의 경계가 명확한지\n5. 웨딩 별도 홈페이지를 후속 프로젝트로 전환할 적정 시점과 조건\n6. 웨딩 후속 구축 기획서와 실제 웹 디자인·개발·3D 프로젝트의 경계\n7. 가격을 크게 바꾸는 변수 7가지\n8. 예산을 줄일 경우 다음 단계로 미룰 항목\n9. 발주사와 외부팀의 역할·자료·승인 경계\n10. 월간 보고서에 반드시 들어갈 항목\n11. 계약서에 명시해야 할 수정·지연·외부비용·해지·소유권 조건\n12. 이 제안이 투명하고 합리적으로 보이기 위해 보완할 점\n\n금액은 부가세 포함 여부를 구분해주세요. 공개된 비교 근거가 있다면 출처를 표시하고, 비교가 어려운 항목은 추정이라고 밝혀주세요.`;
  document.getElementById('generatedPrompt').textContent=prompt;document.getElementById('promptStatus').textContent='대표님의 조건이 반영되었습니다.';const box=document.getElementById('timeOutput');box.style.display='block';box.innerHTML=`현재 입력 기준, 대표님이 반복 업무에 사용하는 시간은 <strong>월 ${hours}시간</strong>입니다.<br><span style="font-size:13px;color:#6B7280">실제 절감 가능 시간은 인터뷰와 운영 방식 확인 후 별도로 산정합니다.</span>`;return prompt;
 }
 async function copyPrompt(){const target=document.getElementById('generatedPrompt');const prompt=target.textContent.trim()==='아직 프롬프트가 생성되지 않았습니다.'?buildPrompt():target.textContent.trim();const status=document.getElementById('promptStatus');try{await navigator.clipboard.writeText(prompt);status.textContent='복사되었습니다. ChatGPT 또는 다른 LLM에 붙여넣어 주세요.'}catch(e){const r=document.createRange();r.selectNodeContents(target);const s=getSelection();s.removeAllRanges();s.addRange(r);status.textContent='프롬프트가 선택되었습니다. Ctrl+C로 복사해 주세요.'}}
 function resetBuilder(){document.querySelectorAll('.builder select').forEach(el=>el.selectedIndex=0);document.querySelectorAll('.builder textarea').forEach(el=>el.value='');const d={explainHours:6,searchHours:6,editHours:4,updateHours:4};Object.entries(d).forEach(([id,v])=>document.getElementById(id).value=v);document.getElementById('generatedPrompt').textContent='아직 프롬프트가 생성되지 않았습니다.';document.getElementById('promptStatus').textContent='설문 후 생성 버튼을 눌러주세요.';document.getElementById('timeOutput').style.display='none'}
-
 
 function krw(n){return new Intl.NumberFormat('ko-KR',{style:'currency',currency:'KRW',maximumFractionDigits:0}).format(Math.round(n||0));}
 function roiNum(id){return Math.max(0,Number(document.getElementById(id)?.value||0));}
 function calculateROI(){
  const investment=roiNum('roiInvestment');
  const eventValue=roiNum('eventMargin')*roiNum('eventDeals');
- const weddingValue=roiNum('weddingMargin')*roiNum('weddingDeals');
  const timeValue=roiNum('savedHoursRoi')*12*roiNum('hourValue');
- const total=eventValue+weddingValue+timeValue;
+ const total=eventValue+timeValue;
  const pct=investment>0?total/investment*100:0;
  const gap=investment-total;
  const eventMargin=roiNum('eventMargin');
- const remainAfterOther=Math.max(0,investment-weddingValue-timeValue);
+ const remainAfterOther=Math.max(0,investment-timeValue);
  const eventNeed=eventMargin>0?Math.ceil(remainAfterOther/eventMargin):null;
  document.getElementById('roiTotal').textContent=total>0?krw(total):'입력 대기';
  document.getElementById('roiSummary').textContent=total>0?`입력한 조건의 연간 가치가 투자액의 ${pct.toFixed(0)}%에 해당합니다.`:'김광호 대표님과 내부 직원의 실제 숫자를 입력해 주세요.';
- let detail=`기업행사 기여이익 ${krw(eventValue)} · 웨딩 B2B 기여이익 ${krw(weddingValue)} · 절약 시간 가치 ${krw(timeValue)}`;
+ let detail=`기업행사 기여이익 ${krw(eventValue)} · 절약 시간 가치 ${krw(timeValue)}`;
  if(total>0){detail+=gap>0?`<br>현재 조건에서 회수까지 남는 금액 ${krw(gap)}`:`<br>현재 입력값 기준 투자액을 ${krw(Math.abs(gap))} 초과합니다.`;}
  if(eventNeed!==null && gap>0){detail+=`<br>다른 조건을 고정하면 기업행사 추가 수주 약 ${eventNeed}건이 필요합니다.`;}
  document.getElementById('roiBreakdown').innerHTML=detail;
 }
-</script>
-</body>
+
+let previewImageData='';
+function previewVal(id){return (document.getElementById(id)?.value||'').trim();}
+function escapePreviewText(s){return String(s||'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));}
+function applyPreview(){
+ const name=previewVal('previewProjectName')||'프로젝트';
+ const location=previewVal('previewLocation')||'지역';
+ const year=previewVal('previewYear')||'연도';
+ const people=previewVal('previewPeople')||'규모 확인';
+ const role=previewVal('previewRole')||'역할 확인';
+ const venue=previewVal('previewVenue')||'장소 확인';
+ const headline=previewVal('previewHeadline')||'기획부터 현장까지, 복잡한 행사를 하나의 흐름으로.';
+ const description=previewVal('previewDescription')||'고객 요청, 피오니 담당 범위, 현장 변수와 대응이 함께 들어갑니다.';
+ document.getElementById('previewHeroTitle').innerHTML=escapePreviewText(headline).replace(/,\s*/,' ,<br>').replace(' ,',',');
+ document.getElementById('previewProjectTitle').textContent=`${name} · ${location} · ${year}`;
+ document.getElementById('previewPeopleOut').textContent=people;
+ document.getElementById('previewRoleOut').textContent=role;
+ document.getElementById('previewVenueOut').textContent=venue;
+ document.getElementById('previewDescriptionOut').textContent=description;
+ const stage=document.getElementById('previewStage'), photo=document.getElementById('previewProjectPhoto');
+ if(previewImageData){stage.style.backgroundImage=`linear-gradient(to top,rgba(4,11,16,.42),rgba(4,11,16,.08)),url(${previewImageData})`;stage.style.backgroundSize='cover';stage.style.backgroundPosition='center';stage.classList.add('has-image');photo.style.backgroundImage=`url(${previewImageData})`;photo.classList.add('has-image');}
+}
+function resetPreview(){
+ const defaults={previewProjectName:'정기총회',previewLocation:'서울',previewYear:'2025',previewPeople:'800명',previewRole:'기획–운영',previewVenue:'호텔 볼룸',previewHeadline:'기획부터 현장까지, 복잡한 행사를 하나의 흐름으로.',previewDescription:'고객 요청, 피오니 담당 범위, 현장 변수와 대응이 사진 사이에 함께 들어갑니다.'};
+ Object.entries(defaults).forEach(([id,v])=>{const el=document.getElementById(id);if(el)el.value=v});
+ const file=document.getElementById('previewImage');if(file)file.value='';previewImageData='';
+ const stage=document.getElementById('previewStage'), photo=document.getElementById('previewProjectPhoto');
+ if(stage){stage.style.backgroundImage='';stage.classList.remove('has-image')}if(photo){photo.style.backgroundImage='';photo.classList.remove('has-image')}
+ applyPreview();
+}
+const previewFileInput=document.getElementById('previewImage');
+if(previewFileInput){previewFileInput.addEventListener('change',e=>{const file=e.target.files?.[0];if(!file)return;const reader=new FileReader();reader.onload=()=>{previewImageData=reader.result;applyPreview()};reader.readAsDataURL(file)})}
+['previewProjectName','previewLocation','previewYear','previewPeople','previewRole','previewVenue','previewHeadline','previewDescription'].forEach(id=>{document.getElementById(id)?.addEventListener('input',applyPreview)});
+
+</script></body>
 </html>
